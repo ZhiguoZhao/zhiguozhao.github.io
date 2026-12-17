@@ -16,7 +16,6 @@ zh:
   equal: 共同一作
   final_pdf: 最终版 PDF
   paper: 论文
-  code: 代码
   zoom: 放大查看
   close: 关闭
   copy: 复制引用
@@ -41,7 +40,6 @@ en:
   equal: Equal contribution
   final_pdf: Final PDF
   paper: Paper
-  code: Code
   zoom: Enlarge
   close: Close
   copy: Copy BibTeX
