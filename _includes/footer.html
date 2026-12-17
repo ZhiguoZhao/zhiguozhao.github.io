@@ -1,7 +1,16 @@
+<section class="visitor-stats" aria-label="{{ t.visitor_globe }}">
+  <iframe class="visitor-globe" title="{{ t.visitor_globe }}" width="216" height="216"
+    sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="strict-origin"
+    srcdoc="<!doctype html><html><head><meta name='viewport' content='width=device-width, initial-scale=1'><base target='_blank'></head><body style='margin:4px'><script id='mmvst_globe' src='https://mapmyvisitors.com/globe.js?d=ynGk0Ka-qGgG3Lq2UenepWXCqKp30UlkyQiQGuQh0yQ&amp;amp;w=200'></script></body></html>"></iframe>
+  <div>
+    <h2>{{ t.visitor_globe }}</h2>
+    <a href="https://mapmyvisitors.com/web/1ca3w#morris-change" referrerpolicy="no-referrer">{{ t.site_traffic_history }}</a>
+    <p>{{ t.visitor_globe_privacy }} <a href="https://mapmyvisitors.com/b/policy" referrerpolicy="no-referrer">{{ t.visitor_globe_policy }}</a></p>
+  </div>
+</section>
 <div class="page__footer-copyright">
   © {{ site.time | date: '%Y' }} {{ site.name }} ·
   <a href="https://jekyllrb.com">Jekyll</a> &amp; Academic Pages (<a href="https://github.com/academicpages/academicpages.github.io">GitHub</a>)
-  <img class="site-views" src="https://hits.sh/zhiguozhao.github.io.svg?view=total&amp;label={{ t.site_views | url_encode }}&amp;color=265bea&amp;labelColor=334155" height="20" alt="{{ t.site_views | escape }}" decoding="async" referrerpolicy="no-referrer">
-  <a href="https://hits.sh/zhiguozhao.github.io/" referrerpolicy="no-referrer">{{ t.site_traffic_history }}</a>
+  <a href="https://hits.sh/zhiguozhao.github.io/" referrerpolicy="no-referrer"><img class="site-views" src="https://hits.sh/zhiguozhao.github.io.svg?view=total&amp;label={{ t.site_views | url_encode }}&amp;color=265bea&amp;labelColor=334155" height="20" alt="{{ t.site_views | escape }}" decoding="async" referrerpolicy="no-referrer"></a>
   <a href="#about">{{ t.top }} {{ icons.up }}</a>
 </div>

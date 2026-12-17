@@ -84,6 +84,10 @@ article { display: grid; grid-template-columns: 32% minmax(0,1fr); gap: 26px; al
 .actions svg { margin-right: 2px }
 .details a:hover, .actions button:hover { text-decoration: underline; text-underline-offset: 3px }
 .page__footer { position: static; margin-top: 38px; border-top-color: var(--line) }
+.visitor-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 6px 0 14px; color: var(--dim); font-size: 14px }
+.visitor-globe { flex: 0 0 216px; border: 0; background: transparent }
+.visitor-stats h2 { margin: 0 0 6px; color: var(--ink); font-size: 17px }
+.visitor-stats p { max-width: 44ch; margin: 8px 0 0 }
 .page__footer-copyright { color: var(--dim); font-size: 13px }
 .site-views { display: inline-block; height: 20px; width: auto; margin-inline: 8px; vertical-align: middle }
 .page__footer-copyright a:last-child { float: right }
