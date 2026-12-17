@@ -1,12 +1,21 @@
+advisors:
+  phd:
+    zh: 暨育雄
+    en: Yuxiong Ji
+    scholar: https://scholar.google.com/citations?user=MwhIehcAAAAJ
+  masters:
+    zh: 李永
+    en: Yong Li
+
 zh:
   lab: 道路与交通工程教育部重点实验室
   bio:
-    - 我目前是同济大学交通学院交通运输工程专业博士研究生，此前分别于2024年和2021年获得北京工业大学软件工程硕士学位和太原理工大学软件工程学士学位。
+    - 我目前在同济大学交通学院攻读交通运输工程博士学位，师从[phd]老师。2024年，我在[masters]老师的指导下获得北京工业大学软件工程硕士学位。2021年，我获得太原理工大学软件工程学士学位。
     - 我的研究方向涵盖自动驾驶与具身智能。早期研究主要围绕多传感器融合与不确定性量化展开。目前，我主要关注多模态视觉语言模型（VLM）、世界模型与自动驾驶规划，探索智能体在复杂环境中的感知、预测、推理与决策机制。
     - 未来，我希望进一步推动从个体智能向群体智能的发展，探索多智能体之间的协同认知、知识共享与联合决策机制。
   education:
-    - [2024.09 – 至今, 同济大学, 交通学院, "交通运输工程，博士在读"]
-    - [2021 – 2024, 北京工业大学, 计算机学院, "软件工程，硕士"]
+    - [2024.09 – 至今, 同济大学, 交通学院, "交通运输工程，博士在读", phd]
+    - [2021 – 2024, 北京工业大学, 计算机学院, "软件工程，硕士", masters]
     - [2017 – 2021, 太原理工大学, 软件学院, "软件工程，学士"]
   projects:
     - title: 车–地–空协同的高速磁浮列车运行环境感知技术研究
@@ -27,12 +36,12 @@ zh:
 en:
   lab: Key Laboratory of Road and Traffic Engineering, Ministry of Education, Tongji University
   bio:
-    - I am a PhD student in Transportation Engineering at the College of Transportation, Tongji University. I received my master’s degree in Software Engineering from Beijing University of Technology in 2024 and my bachelor’s degree in Software Engineering from Taiyuan University of Technology in 2021.
+    - I am a PhD student in Transportation Engineering at Tongji University’s College of Transportation, advised by [phd]. I earned my master’s degree in Software Engineering at Beijing University of Technology in 2024 under the supervision of [masters]. I received my bachelor’s degree in Software Engineering from Taiyuan University of Technology in 2021.
     - My research spans autonomous driving and embodied intelligence. My early work focused on multi-sensor fusion and uncertainty quantification. I now study vision-language models (VLMs), world models and motion planning for autonomous driving. I explore how agents perceive complex environments, predict what will happen, reason and make decisions.
     - I hope to advance the transition from individual to collective intelligence by studying how multiple agents develop a shared understanding of their environment, share knowledge and make decisions together.
   education:
-    - [Sep 2024 – Present, Tongji University, College of Transportation, "PhD in Transportation Engineering (in progress)"]
-    - [2021 – 2024, Beijing University of Technology, College of Computer Science, "Master’s degree in Software Engineering"]
+    - [Sep 2024 – Present, Tongji University, College of Transportation, "PhD in Transportation Engineering (in progress)", phd]
+    - [2021 – 2024, Beijing University of Technology, College of Computer Science, "Master’s degree in Software Engineering", masters]
     - [2017 – 2021, Taiyuan University of Technology, College of Software, "Bachelor’s degree in Software Engineering"]
   projects:
     - title: Cooperative Perception for High-Speed Maglev Trains Using Onboard, Ground and Aerial Sensors

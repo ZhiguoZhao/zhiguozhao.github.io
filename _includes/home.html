@@ -3,7 +3,11 @@
 {% assign profile = site.data.profile[page.lang] %}
 <h1 class="page__title">{% include heading.html key="about" %}</h1>
 <div class="intro">
-  {% for paragraph in profile.bio %}<p>{{ paragraph }}</p>{% endfor %}
+  {% capture phd %}{% include advisor.html id="phd" %}{% endcapture %}
+  {% capture masters %}{% include advisor.html id="masters" %}{% endcapture %}
+  {% for paragraph in profile.bio %}
+    <p>{{ paragraph | replace: '[phd]', phd | replace: '[masters]', masters }}</p>
+  {% endfor %}
 </div>
 <section class="interests" aria-labelledby="research-interests">
   <h2 id="research-interests">{% include heading.html key="interests" %}</h2>

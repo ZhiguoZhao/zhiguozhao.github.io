@@ -231,7 +231,8 @@ dialog .copy svg { margin-right: 6px }
 .cv li ul { margin-bottom: .9em }
 .cv li li { margin-bottom: .15em }
 .cv li strong { display: block; text-wrap: balance; color: var(--ink) }
-.cv .period { white-space: nowrap }
+.cv .period, .cv .advisor, .advisor-name { white-space: nowrap }
+a.advisor-name { color: var(--blue); text-underline-offset: 3px }
 .cv li li { text-wrap: pretty }
 .greedy-nav .nav-section a { margin-inline: 14px }
 @media (max-width: 1110px) {

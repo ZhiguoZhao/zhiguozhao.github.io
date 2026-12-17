@@ -1,0 +1,7 @@
+{%- assign advisor = site.data.profile.advisors[include.id] -%}
+{%- assign name = advisor[page.lang] | escape -%}
+{%- if advisor.scholar -%}
+  <a class="advisor-name" href="{{ advisor.scholar | escape }}" title="{{ name }} · Google Scholar" target="_blank" rel="noopener">{{ name }}</a>
+{%- else -%}
+  <span class="advisor-name">{{ name }}</span>
+{%- endif -%}
