@@ -4,7 +4,8 @@
     "source": "AAAI Conference on Artificial Intelligence", "accepted": true,
     "title": "TRACE-VLA: Trajectory-Indexed Grounding and Evidential Reasoning for Vision-Language-Action Planning",
     "authors": "Zhiguo Zhao, Kun Chen, Xiaoxi Hu, Cairong Zhao, Cong Zhao, Yuxiong Ji",
-    "url": "https://zhaocong828.github.io/files/trace_vla_aaai.pdf",
+    "pdf": "/files/TRACE-VLA.pdf",
+    "code": "https://github.com/ZhiguoZhao/TRACE-VLA", "code_label": "GitHub",
     "zh": "将候选路点与车辆、道路和场景信息关联，区分行驶风险与判断的不确定性。",
     "en": "TRACE-VLA links each waypoint to agents, map features and scene cues so the planner can distinguish driving risk from uncertainty in its assessment."
   },

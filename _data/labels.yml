@@ -14,7 +14,7 @@ zh:
   preprint: 预印本
   accepted: 已录用
   equal: 共同一作
-  public: 公开稿
+  final_pdf: 最终版 PDF
   paper: 论文
   code: 代码
   zoom: 放大查看
@@ -39,7 +39,7 @@ en:
   preprint: Preprints
   accepted: Accepted
   equal: Equal contribution
-  public: Public PDF
+  final_pdf: Final PDF
   paper: Paper
   code: Code
   zoom: Enlarge

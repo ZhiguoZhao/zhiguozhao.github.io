@@ -1,4 +1,6 @@
-{% if p.arxiv %}
+{% if p.pdf %}
+  {% assign url = site.url | append: site.baseurl | append: p.pdf %}
+{% elsif p.arxiv %}
   {% assign url = "https://arxiv.org/abs/" | append: p.arxiv %}
 {% elsif p.doi %}
   {% assign url = "https://doi.org/" | append: p.doi %}
@@ -23,8 +25,8 @@
     <p class="summary">{{ p[page.lang] }}</p>
     <div class="actions">
       {% if p.arxiv %}<a href="https://arxiv.org/pdf/{{ p.arxiv }}" target="_blank" rel="noopener">{{ icons.file }} PDF</a>{% endif %}
-      <a href="{{ url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.accepted %}{{ t.public }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
-      {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">{{ icons.github }} {{ t.code }}</a>{% endif %}
+      <a href="{{ url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.pdf %}{{ t.final_pdf }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
+      {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">{{ icons.github }} {{ p.code_label | default: t.code }}</a>{% endif %}
       <button class="cite" aria-haspopup="dialog">{{ icons.quote }} BibTeX</button>
     </div>
     {% capture bib %}{% include citation.html %}{% endcapture %}
