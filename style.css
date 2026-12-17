@@ -172,3 +172,45 @@ dialog .copy svg { margin-right: 6px }
   html { scroll-behavior: auto }
   * { animation: none !important; transition: none !important }
 }
+.page__content .interests h2 {
+  margin: 20px 0 9px;
+  border: 0;
+  padding: 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.interests ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  gap: 5px 12px;
+}
+.page__content .interests li {
+  position: relative;
+  margin: 0;
+  padding-left: 15px;
+  font-size: 15px;
+  line-height: 1.65;
+  list-style: none;
+}
+.interests li::before {
+  content: "";
+  position: absolute;
+  top: .64em;
+  left: 1px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+.interests span { color: var(--dim); font-size: 14px; display: inline-block }
+@media (max-width: 1050px) and (min-width: 925px), (max-width: 775px) {
+  html:lang(zh) .interests ul { grid-template-columns: 1fr }
+}
+@media (max-width: 570px) {
+  .interests ul { grid-template-columns: 1fr; gap: 3px }
+  .page__content .interests li { font-size: 14px; padding-left: 12px }
+  .interests span { font-size: 13px }
+}

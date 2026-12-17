@@ -2,6 +2,14 @@
 {% assign icons = site.data.icons %}
 <h1 class="page__title">{{ t.about }}</h1>
 <p class="intro">{{ t.bio }}</p>
+<section class="interests" aria-labelledby="research-interests">
+  <h2 id="research-interests">{{ t.interests }}</h2>
+  <ul>
+    {% for interest in site.data.interests %}
+      <li>{% if page.lang == 'zh' %}{{ interest.zh }}<span>（{{ interest.en }}）</span>{% else %}{{ interest.en }}{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
 <section id="publications">
   <div class="toolbar">
     <h2>{{ t.papers }}</h2>

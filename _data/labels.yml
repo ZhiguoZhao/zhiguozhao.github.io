@@ -6,7 +6,8 @@ zh:
   role: 博士研究生
   school: 同济大学交通学院
   location: 中国 · 上海
-  bio: 我在同济大学交通学院攻读博士学位，研究车路协同感知与自动驾驶规划。我关注车辆如何利用路侧传感器补充视野，在遮挡和通信延迟下评估风险、选择轨迹。
+  bio: 我的研究方向涵盖自动驾驶与具身智能。早期研究主要围绕多传感器融合与不确定性量化展开。目前，我主要关注多模态视觉语言模型（VLM）、世界模型与自动驾驶规划，探索智能体在复杂环境中的感知、预测、推理与决策机制。未来，我希望进一步推动从个体智能向群体智能的发展，探索多智能体之间的协同认知与联合决策。
+  interests: 研究兴趣（Research Interests）
   all: 全部
   conference: 会议
   journal: 期刊
@@ -30,7 +31,8 @@ en:
   role: PhD Student
   school: Tongji University
   location: Shanghai, China
-  bio: I am a PhD student in the College of Transportation at Tongji University. I study cooperative perception and planning for autonomous driving, with a focus on how vehicles combine onboard and roadside observations, assess risk and plan trajectories with incomplete information.
+  bio: My research spans autonomous driving and embodied intelligence. My early work focused on multi-sensor fusion and uncertainty quantification. I now study vision-language models (VLMs), world models and planning for autonomous driving, exploring how agents perceive complex environments, predict what will happen, reason and make decisions. Looking ahead, I hope to help advance the field from individual to collective intelligence by studying how multiple agents develop a shared understanding of their environment and make decisions together.
+  interests: Research Interests
   all: All
   conference: Conferences
   journal: Journals
