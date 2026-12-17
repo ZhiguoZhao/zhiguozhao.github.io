@@ -40,6 +40,7 @@
       {% if p.arxiv %}<a href="https://arxiv.org/pdf/{{ p.arxiv }}" target="_blank" rel="noopener">{{ icons.file }} PDF</a>{% endif %}
       <a href="{{ p.paper_url | default: url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.pdf %}{{ t.final_pdf }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
       {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">{{ icons.github }} GitHub</a>{% endif %}
+      {% if p.demo %}<a href="{{ p.demo | relative_url }}">{{ icons.link }} {{ t.planning_demo }}</a>{% endif %}
       <button class="cite" aria-haspopup="dialog">{{ icons.quote }} BibTeX</button>
     </div>
     {% capture bib %}{% include citation.html %}{% endcapture %}

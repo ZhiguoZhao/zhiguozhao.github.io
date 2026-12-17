@@ -21,6 +21,7 @@ zh:
   equal: 表示共同第一作者。
   final_pdf: 最终版 PDF
   paper: 论文
+  planning_demo: 规划演示
   zoom: 放大查看
   close: 关闭
   copy: 复制引用
@@ -50,6 +51,7 @@ en:
   equal: Equal first authorship.
   final_pdf: Final PDF
   paper: Paper
+  planning_demo: Planning Demo
   zoom: Enlarge
   close: Close
   copy: Copy BibTeX

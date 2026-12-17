@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore four APLaW-V2X cooperative planning replays with aligned vehicle, roadside and bird’s-eye views.">
+  <meta property="og:title" content="APLaW-V2X · Cooperative Planning Demo">
+  <meta property="og:description" content="Four replayable scenarios with synchronized vehicle, roadside, and bird’s-eye views.">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhiguozhao.github.io/APLaW-V2X/">
+  <meta property="og:image" content="https://zhiguozhao.github.io/APLaW-V2X/assets/posters/mixed-traffic.webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="336">
+  <meta property="og:image:alt" content="Vehicle, roadside, and bird’s-eye views from the mixed traffic replay">
+  <link rel="canonical" href="https://zhiguozhao.github.io/APLaW-V2X/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/demo.css">
+  <script src="assets/demo.js" type="module"></script>
+  <title>APLaW-V2X · Cooperative Planning Demo</title>
+</head>
+<body>
+  <a class="skip" href="#replay">Skip to replay</a>
+  <header>
+    <div class="container masthead">
+      <a class="brand" href="#main"><img src="assets/mark.svg" width="30" height="30" alt=""> APLaW-V2X</a>
+      <nav aria-label="Project links">
+        <a href="https://arxiv.org/abs/2611.35487">Paper ↗</a>
+        <a href="https://zhiguozhao.github.io/en/#aplaw">Author page ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <section class="intro">
+      <p class="eyebrow">DAIR-V2X-Seq · Cooperative planning</p>
+      <h1>APLaW-V2X</h1>
+      <p class="paper-title">Asynchronous Persistent Latent Worlds for Cooperative Generative Planning</p>
+      <p>Watch how the vehicle’s plan changes across four recorded traffic scenarios. Each replay aligns the vehicle camera, roadside camera, and bird’s-eye view of the next 4.5 seconds of planned motion.</p>
+    </section>
+
+    <section class="viewer" id="replay" aria-labelledby="viewer-title">
+      <div class="viewer-title"><h2 id="viewer-title">Trajectory replay</h2><p>60 frames per scene · 10 FPS playback</p></div>
+      <div class="scene-tabs" role="tablist" aria-label="Traffic scenarios">
+        <button type="button" role="tab" id="scene-0" aria-controls="scene-panel" aria-selected="true">Mixed traffic</button>
+        <button type="button" role="tab" id="scene-1" aria-controls="scene-panel" aria-selected="false" tabindex="-1">Dense left turn</button>
+        <button type="button" role="tab" id="scene-2" aria-controls="scene-panel" aria-selected="false" tabindex="-1">Pedestrian-rich left turn</button>
+        <button type="button" role="tab" id="scene-3" aria-controls="scene-panel" aria-selected="false" tabindex="-1">Dense right turn</button>
+      </div>
+      <div id="scene-panel" role="tabpanel" aria-labelledby="scene-0">
+        <div class="view-bar" role="group" aria-label="Replay view">
+          <button type="button" data-view="all" aria-pressed="true">All views</button>
+          <button type="button" data-view="vehicle" aria-pressed="false">Vehicle</button>
+          <button type="button" data-view="roadside" aria-pressed="false">Roadside</button>
+          <button type="button" data-view="bev" aria-pressed="false">BEV</button>
+        </div>
+        <div class="stage" id="stage" data-view="all">
+          <video id="video" width="1440" height="336" controls playsinline preload="metadata" poster="assets/posters/mixed-traffic.webp" aria-label="Mixed traffic replay">
+            <source src="assets/video/mixed-traffic.mp4" type="video/mp4">
+            <a href="assets/video/mixed-traffic.mp4">Open the mixed traffic replay</a>
+          </video>
+        </div>
+        <div class="player-controls">
+          <div class="control-row">
+            <button type="button" id="play" class="primary">Play</button>
+            <button type="button" id="prev" aria-label="Previous frame">← Frame</button>
+            <button type="button" id="next" aria-label="Next frame">Frame →</button>
+            <label class="loop"><input id="loop" type="checkbox"> Loop</label>
+            <button type="button" class="fullscreen" id="fullscreen">Fullscreen ↗</button>
+          </div>
+          <div class="timeline">
+            <label for="seek">Timeline</label>
+            <input type="range" id="seek" min="0" max="59" value="0" step="1" aria-valuetext="Frame 1 of 60, 0.0 seconds">
+            <output id="timestamp" for="seek">01 / 60 · 0.0 s</output>
+          </div>
+        </div>
+        <div class="legend" aria-label="Trajectory colors">
+          <span><i class="swatch recorded"></i> Recorded trajectory</span>
+          <span><i class="swatch omni"></i> OmniV2X</span>
+          <span><i class="swatch aplaw"></i> APLaW-V2X</span>
+        </div>
+        <p class="player-status" id="status" role="status" hidden></p>
+      </div>
+    </section>
+
+    <section class="scene-summary" aria-labelledby="scene-title">
+      <div>
+        <p class="eyebrow">Selected scene</p>
+        <h2 id="scene-title">Mixed traffic</h2>
+        <p id="scene-description">Follow the vehicle through the intersection and look for the point where the planned and recorded paths realign.</p>
+      </div>
+      <div class="scene-metrics">
+        <p>Mean trajectory error across 60 replay frames</p>
+        <dl>
+          <div><dt>APLaW-V2X</dt><dd id="ours">0.541 <span>m</span></dd></div>
+          <div><dt>OmniV2X</dt><dd id="baseline">0.647 <span>m</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="paper-context" aria-labelledby="context-title">
+      <div>
+        <p class="eyebrow">About the method</p>
+        <h2 id="context-title">Planning with delayed roadside observations</h2>
+      </div>
+      <p>APLaW-V2X maintains a persistent latent world state. Source-Time Replay incorporates a delayed roadside message at its capture time and propagates the update to the current planning state. The roadside encoder transmits compact tokens for trajectory planning. <a href="https://arxiv.org/abs/2611.35487">Read the paper ↗</a></p>
+    </section>
+  </main>
+  <footer class="container">
+    <p>APLaW-V2X · Planning replays from <a href="https://github.com/AIR-THU/DAIR-V2X-Seq">DAIR-V2X-Seq</a></p>
+    <a href="https://zhiguozhao.github.io/en/#aplaw">Zhiguo Zhao’s academic homepage</a>
+  </footer>
+</body>
+</html>

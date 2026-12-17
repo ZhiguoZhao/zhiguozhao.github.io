@@ -12,6 +12,7 @@
   {
     "id": "aplaw", "kind": "preprint", "venue": "arXiv", "year": 2026,
     "arxiv": "2611.35487",
+    "demo": "/APLaW-V2X/",
     "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
     "authors": "Zhiguo Zhao, Siyi Yan, Peitong Wu, Xiaoxi Hu, Kun Chen, Cong Zhao, Cairong Zhao, Yuchuan Du, Yuxiong Ji",
     "zh": "按采集时刻将延迟的路侧观测写回历史状态，再推演至当前时刻以规划轨迹。",
