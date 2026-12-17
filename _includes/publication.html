@@ -9,12 +9,12 @@
 {% endif %}
 <article class="{{ p.kind }}" id="{{ p.id }}">
   <button class="figure" aria-label="{{ t.zoom }} · {{ p.title | escape }}" aria-haspopup="dialog">
-    <img src="/assets/{{ p.id }}.webp" alt="{{ p.title | escape }}" {% if forloop.index > 2 %}loading="lazy"{% endif %}>
+    <img src="/assets/{{ p.id }}.webp" alt="{{ p.title | escape }}" {% if p.id != 'trace' %}loading="lazy"{% endif %}>
     {{ icons.zoom }}
   </button>
   <div class="details">
-    <div class="venue"><b>{{ p.venue }} {{ p.year }}</b>
-      <span>{% if p.arxiv %}arXiv:{{ p.arxiv }}{% elsif p.source == p.venue %}Vol. {{ p.volume }} ({{ p.number }}){% else %}{{ p.source }}{% endif %}{% if p.accepted %} · {{ t.accepted }}{% endif %}</span>
+    <div class="venue"><b>{% if p.venue == 'ITSC' %}IEEE {% endif %}{{ p.venue }}{% if p.venue == 'AAAI' or p.arxiv %} {{ p.year }}{% endif %}</b>
+      <span>{% if p.arxiv %}arXiv:{{ p.arxiv }}{% elsif p.kind == 'journal' %}{{ p.source }}, {{ p.volume }}({{ p.number }}), {{ p.pages | replace: '--', '–' }}, {{ p.year }}.{% else %}{{ p.source }} ({{ p.venue }}), {{ p.year }}.{% endif %}{% if p.accepted %} · {{ t.accepted }}{% endif %}</span>
     </div>
     <h3><a href="{{ url }}" target="_blank" rel="noopener">{{ p.title | escape }}</a></h3>
     <p class="authors">
@@ -25,7 +25,7 @@
     <p class="summary">{{ p[page.lang] }}</p>
     <div class="actions">
       {% if p.arxiv %}<a href="https://arxiv.org/pdf/{{ p.arxiv }}" target="_blank" rel="noopener">{{ icons.file }} PDF</a>{% endif %}
-      <a href="{{ url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.pdf %}{{ t.final_pdf }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
+      <a href="{{ p.paper_url | default: url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.pdf %}{{ t.final_pdf }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
       {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">{{ icons.github }} GitHub</a>{% endif %}
       <button class="cite" aria-haspopup="dialog">{{ icons.quote }} BibTeX</button>
     </div>

@@ -1,19 +1,22 @@
 zh:
   title: 赵治国 · Zhiguo Zhao | 同济大学
-  about: 个人简介
-  papers: 发表论文
+  about: 关于我
+  papers: 代表性论文
+  education: 教育经历
+  projects: 科研项目
+  honors: 荣誉奖励
+  preprints: 预印本
   switch: English
   role: 博士研究生
   school: 同济大学交通学院
   location: 中国 · 上海
-  bio: 我的研究方向涵盖自动驾驶与具身智能。早期研究主要围绕多传感器融合与不确定性量化展开。目前，我主要关注多模态视觉语言模型（VLM）、世界模型与自动驾驶规划，探索智能体在复杂环境中的感知、预测、推理与决策机制。未来，我希望进一步推动从个体智能向群体智能的发展，探索多智能体之间的协同认知与联合决策。
-  interests: 研究兴趣（Research Interests）
+  interests: 研究兴趣
   all: 全部
   conference: 会议
   journal: 期刊
   preprint: 预印本
   accepted: 已录用
-  equal: 共同一作
+  equal: 表示共同第一作者。
   final_pdf: 最终版 PDF
   paper: 论文
   zoom: 放大查看
@@ -24,20 +27,23 @@ zh:
   top: 回到顶部
 en:
   title: Zhiguo Zhao | Tongji University
-  about: About me
-  papers: Publications
+  about: About Me
+  papers: Selected Publications
+  education: Education
+  projects: Research Projects
+  honors: Honors & Awards
+  preprints: Preprints
   switch: 中文
   role: PhD Student
-  school: Tongji University
+  school: College of Transportation, Tongji University
   location: Shanghai, China
-  bio: My research spans autonomous driving and embodied intelligence. My early work focused on multi-sensor fusion and uncertainty quantification. I now study vision-language models (VLMs), world models and planning for autonomous driving, exploring how agents perceive complex environments, predict what will happen, reason and make decisions. Looking ahead, I hope to help advance the field from individual to collective intelligence by studying how multiple agents develop a shared understanding of their environment and make decisions together.
   interests: Research Interests
   all: All
   conference: Conferences
   journal: Journals
   preprint: Preprints
   accepted: Accepted
-  equal: Equal contribution
+  equal: Equal first authorship.
   final_pdf: Final PDF
   paper: Paper
   zoom: Enlarge

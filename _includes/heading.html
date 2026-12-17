@@ -1,0 +1,1 @@
+{{ t[include.key] | escape }}{% if page.lang == 'zh' %}<span class="translation" lang="en"> · {{ site.data.labels.en[include.key] | escape }}</span>{% endif %}

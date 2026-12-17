@@ -1,13 +1,13 @@
 [
   {
     "id": "trace", "kind": "conference", "venue": "AAAI", "year": 2027,
-    "source": "AAAI Conference on Artificial Intelligence", "accepted": true,
+    "source": "The 41st AAAI Conference on Artificial Intelligence", "accepted": true,
     "title": "TRACE-VLA: Trajectory-Indexed Grounding and Evidential Reasoning for Vision-Language-Action Planning",
     "authors": "Zhiguo Zhao, Kun Chen, Xiaoxi Hu, Cairong Zhao, Cong Zhao, Yuxiong Ji",
     "pdf": "/files/TRACE-VLA.pdf",
     "code": "https://github.com/ZhiguoZhao/TRACE-VLA",
-    "zh": "将候选路点与车辆、道路和场景信息关联，区分行驶风险与判断的不确定性。",
-    "en": "TRACE-VLA links each waypoint to agents, map features and scene cues so the planner can distinguish driving risk from uncertainty in its assessment."
+    "zh": "提出面向自动驾驶视觉语言动作模型的可信规划框架，通过轨迹点级场景证据关联、证据风险推理与不确定性引导的轨迹规划，提升复杂交通环境下的决策可靠性。",
+    "en": "TRACE-VLA links each waypoint to scene evidence, reasons about risk and uses uncertainty to guide trajectory planning. These steps help vision-language-action models make more reliable driving decisions in complex traffic."
   },
   {
     "id": "gap2co", "kind": "preprint", "venue": "arXiv", "year": 2026,
@@ -26,31 +26,31 @@
     "en": "APLaW-V2X inserts delayed roadside observations at their capture time and replays the updated world state forward to plan the vehicle’s next trajectory."
   },
   {
-    "id": "belt", "kind": "journal", "venue": "T-ITS", "year": 2026,
+    "id": "belt", "kind": "journal", "venue": "IEEE T-ITS", "year": 2026,
     "source": "IEEE Transactions on Intelligent Transportation Systems", "volume": "27", "number": "1", "pages": "725--741",
     "title": "BELT-Fusion: Bayesian Evidential Late Fusion for Trustworthy V2X Perception",
     "authors": "Zhiguo Zhao, Cong Zhao, Kun Chen, Yuxiong Ji, Yuchuan Du",
     "doi": "10.1109/TITS.2025.3625597", "code": "https://github.com/ZhiguoZhao/BELT-Fusion",
-    "zh": "估计单车感知与多源融合的不确定性，动态调整各方检测结果的权重。",
-    "en": "BELT-Fusion estimates uncertainty for each agent and across agents to reweight detections under localization errors and communication delays."
+    "zh": "提出基于贝叶斯证据学习的多智能体感知融合框架，对定位误差、时间不同步及模型异构带来的不确定性进行建模，提高复杂环境下感知融合的可靠性。",
+    "en": "BELT-Fusion uses Bayesian evidential learning to model uncertainty from localization errors, asynchronous measurements and differences between models. It uses these estimates to combine perceptions from multiple agents more reliably."
   },
   {
     "id": "evmvx", "kind": "conference", "venue": "ITSC", "year": 2025,
     "source": "IEEE 28th International Conference on Intelligent Transportation Systems", "pages": "1989--1996",
-    "title": "EvMVX-Net: Uncertainty-Aware 3D Object Detection via Evidential Regression and Mixture of Normal-Inverse Gamma Distributions",
+    "title": "EvMVX-Net: Uncertainty-aware 3D Object Detection via Evidential Regression and Mixture of Normal-inverse Gamma Distributions",
     "authors": "Zhiguo Zhao, Cong Zhao, Kun Chen, Xiaoxi Hu, Yuhuan Du, Yuxiong Ji",
     "doi": "10.1109/ITSC60802.2025.11423007",
-    "zh": "结合激光雷达与多模态分支的预测及其不确定性，提高三维目标定位精度。",
-    "en": "EvMVX-Net estimates uncertainty in a LiDAR branch and a multimodal branch, then combines their predictions for more precise 3D object detection."
+    "zh": "提出基于证据回归与混合分布的多模态三维目标检测方法，实现对检测结果不确定性的显式建模，提升传感器噪声干扰下目标检测的可靠性。",
+    "en": "EvMVX-Net uses evidential regression and mixture distributions to model uncertainty in multimodal 3D detections, improving reliability under sensor noise."
   },
   {
     "id": "sensors", "kind": "journal", "venue": "Sensors", "year": 2023,
     "source": "Sensors", "volume": "23", "number": "23", "pages": "9527",
     "title": "Automatic Roadside Camera Calibration with Transformers",
     "authors": "Yong Li, Zhiguo Zhao, Yunli Chen, Xiaoting Zhang, Rui Tian", "equal": 2,
-    "doi": "10.3390/s23239527",
-    "zh": "用 Transformer 提取场景与车辆特征，通过检测消失点自动标定路侧相机。",
-    "en": "A Transformer combines geometric and semantic cues from vehicles and road scenes to detect vanishing points and calibrate roadside cameras automatically."
+    "doi": "10.3390/s23239527", "paper_url": "https://www.mdpi.com/1424-8220/23/23/9527",
+    "zh": "提出基于 Transformer 的路侧相机自动标定方法，利用道路场景中的几何结构与语义信息实现消失点检测和相机参数估计。",
+    "en": "A Transformer uses geometric structure and semantic cues in road scenes to detect vanishing points and estimate roadside camera parameters automatically."
   },
   {
     "id": "geofig", "kind": "conference", "venue": "ITSC", "year": 2023,
@@ -58,7 +58,7 @@
     "title": "A Spatial Alignment Framework Using Geolocation Cues for Roadside Multi-View Multi-Sensor Fusion",
     "authors": "Zhiguo Zhao, Yong Li, Yunli Chen, Xiaoting Zhang, Rui Tian",
     "doi": "10.1109/ITSC57777.2023.10421965",
-    "zh": "以车辆地理位置为参照，将路口多个相机与激光雷达的观测对齐至同一坐标系。",
-    "en": "Vehicle geolocations provide a shared reference for aligning observations from roadside cameras and LiDAR sensors across an intersection."
+    "zh": "提出基于地理位置信息的多视角、多传感器空间对齐框架，实现不同位置传感器在统一地理坐标系下的空间配准。",
+    "en": "This framework uses geolocation cues to align observations from sensors at different locations in a common geographic coordinate system."
   }
 ]

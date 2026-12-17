@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ t.title }}</title>
-<meta name="description" content="{{ t.bio | escape }}">
+<meta name="description" content="{{ site.data.profile[page.lang].bio[1] | escape }}">
 <link rel="canonical" href="{{ site.url }}/{% if page.lang == 'en' %}en/{% endif %}">
 <link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
 <link rel="alternate" hreflang="zh-CN" href="{{ site.url }}/">

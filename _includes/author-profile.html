@@ -7,11 +7,14 @@
   </div>
   <div class="author__content">
     <h2 class="author__name" itemprop="name">{% if page.lang == 'zh' %}赵治国 <span>{{ author.name }}</span>{% else %}{{ author.name }} <span>赵治国</span>{% endif %}</h2>
-    <p class="author__bio">{{ t.role }}</p>
+    <p class="author__bio">{{ t.school }} · {{ t.role }}</p>
+  </div>
+  <div class="author__lab">
+    {% if page.lang == 'zh' %}<p>{{ site.data.profile.zh.lab }}</p>{% endif %}
+    <p lang="en">{{ site.data.profile.en.lab }}</p>
   </div>
   <div class="author__urls-wrapper">
     <ul class="author__urls social-icons">
-      <li class="affiliation">{{ icons.school }} {{ t.school }}</li>
       <li class="location">{{ icons.pin }} {{ t.location }}</li>
       <li><a href="mailto:{{ author.email }}">{{ icons.mail }} {{ author.email }}</a></li>
       <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener">{{ icons.github }} GitHub</a></li>

@@ -1,0 +1,52 @@
+zh:
+  lab: 道路与交通工程教育部重点实验室
+  bio:
+    - 我目前是同济大学交通学院交通运输工程专业博士研究生，此前分别于2024年和2021年获得北京工业大学软件工程硕士学位和太原理工大学软件工程学士学位。
+    - 我的研究方向涵盖自动驾驶与具身智能。早期研究主要围绕多传感器融合与不确定性量化展开。目前，我主要关注多模态视觉语言模型（VLM）、世界模型与自动驾驶规划，探索智能体在复杂环境中的感知、预测、推理与决策机制。
+    - 未来，我希望进一步推动从个体智能向群体智能的发展，探索多智能体之间的协同认知、知识共享与联合决策机制。
+  education:
+    - [2024.09 – 至今, 同济大学, 交通学院, "交通运输工程，博士在读"]
+    - [2021 – 2024, 北京工业大学, 计算机学院, "软件工程，硕士"]
+    - [2017 – 2021, 太原理工大学, 软件学院, "软件工程，学士"]
+  projects:
+    - title: 车–地–空协同的高速磁浮列车运行环境感知技术研究
+      meta: 2026 – 至今 ｜ 参与
+      description: 面向高速磁浮列车运行环境，研究车载、地面与空中多视角协同感知方法，开展复杂环境下的小目标检测与多源信息融合研究。
+    - title: 基于车路云一体化的自主代客泊车运控系统关键技术
+      meta: 2024 – 2026 ｜ 揭榜挂帅项目 ｜ 参与
+      description: 面向智能停车场景，开展自主代客泊车系统设计与研发，研究停车场环境感知、车辆自主寻位与泊车运行控制技术。
+    - title: 人车路协同无人驾驶可信性评价关键技术与标准研究
+      meta: 重点研发项目 ｜ 参与
+      description: 围绕无人驾驶系统可信性评价，参与评价方法研究、实地调研、项目验收及中国汽车工程学会团体标准编制工作。
+    - title: 杭州亚运会车路协同智能感知项目
+      meta: 2021.09 – 2023.09 ｜ 参与
+      description: 开展路侧相机自动标定、单目高精度定位以及相机与激光雷达的多传感器空间同步研究。
+  honors:
+    - 北京工业大学研究生科技创新奖
+    - 太原理工大学软件学院优秀毕业生
+en:
+  lab: Key Laboratory of Road and Traffic Engineering, Ministry of Education, Tongji University
+  bio:
+    - I am a PhD student in Transportation Engineering at the College of Transportation, Tongji University. I received my master’s degree in Software Engineering from Beijing University of Technology in 2024 and my bachelor’s degree in Software Engineering from Taiyuan University of Technology in 2021.
+    - My research spans autonomous driving and embodied intelligence. My early work focused on multi-sensor fusion and uncertainty quantification. I now study vision-language models (VLMs), world models and motion planning for autonomous driving. I explore how agents perceive complex environments, predict what will happen, reason and make decisions.
+    - I hope to advance the transition from individual to collective intelligence by studying how multiple agents develop a shared understanding of their environment, share knowledge and make decisions together.
+  education:
+    - [Sep 2024 – Present, Tongji University, College of Transportation, "PhD in Transportation Engineering (in progress)"]
+    - [2021 – 2024, Beijing University of Technology, College of Computer Science, "Master’s degree in Software Engineering"]
+    - [2017 – 2021, Taiyuan University of Technology, College of Software, "Bachelor’s degree in Software Engineering"]
+  projects:
+    - title: Cooperative Perception for High-Speed Maglev Trains Using Onboard, Ground and Aerial Sensors
+      meta: 2026 – Present · Participant
+      description: I study how onboard, ground-based and aerial sensors can work together to detect small objects and combine observations in complex environments along high-speed maglev routes.
+    - title: Key Technologies for Automated Valet Parking Control Using Integrated Vehicle, Roadside and Cloud Systems
+      meta: 2024 – 2026 · Open competition project · Participant
+      description: I contributed to the design and development of an automated valet parking system, focusing on parking lot perception, autonomous parking space search and vehicle control.
+    - title: Technologies and Standards for Assessing the Trustworthiness of Autonomous Driving with Human, Vehicle and Roadside Cooperation
+      meta: Key R&D project · Participant
+      description: I helped develop evaluation methods, conduct field studies, carry out project acceptance reviews and draft a technical standard for the China Society of Automotive Engineers.
+    - title: Cooperative Vehicle–Infrastructure Perception for the Hangzhou Asian Games
+      meta: Sep 2021 – Sep 2023 · Participant
+      description: I worked on automatic roadside camera calibration, high-precision monocular localization and spatial alignment of cameras and LiDAR sensors.
+  honors:
+    - Graduate Science and Technology Innovation Award, Beijing University of Technology
+    - Outstanding Graduate, College of Software, Taiyuan University of Technology

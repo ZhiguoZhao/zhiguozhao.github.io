@@ -8,6 +8,9 @@ function filterBy(kind) {
   if (![...filters].some(button => button.dataset.kind === kind)) kind = 'all';
   for (const button of filters) button.setAttribute('aria-pressed', button.dataset.kind === kind);
   for (const paper of papers) paper.hidden = kind !== 'all' && !paper.classList.contains(kind);
+  for (const group of publications.querySelectorAll('.paper-group')) {
+    group.hidden = !group.querySelector('article:not([hidden])');
+  }
   const params = kind === 'all' ? '' : '?type=' + kind;
   languageLink.setAttribute('href', languagePath + params);
   return params;
@@ -20,14 +23,26 @@ for (const button of filters) {
 }
 filterBy(new URLSearchParams(location.search).get('type'));
 
-const [aboutLink, pubsLink] = document.querySelectorAll('.section');
+const navLinks = [...document.querySelectorAll('.section')];
+const sections = navLinks.map(link => document.querySelector(link.hash));
+const masthead = document.querySelector('.masthead');
 function updateNav() {
-  const scrolled = publications.getBoundingClientRect().top <= document.querySelector('.masthead').offsetHeight + 8;
-  (scrolled ? aboutLink : pubsLink).removeAttribute('aria-current');
-  (scrolled ? pubsLink : aboutLink).setAttribute('aria-current', 'location');
+  const top = masthead.offsetHeight + 18;
+  const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+  let current = sections.findLastIndex(section => section.getBoundingClientRect().top <= top);
+  if (atEnd) {
+    const target = navLinks.findIndex(link => link.hash === location.hash);
+    current = target >= 0 && sections[target].getBoundingClientRect().top >= top - 20
+      ? target : sections.length - 1;
+  }
+  navLinks.forEach((link, i) => {
+    if (i === current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
 }
 addEventListener('scroll', updateNav, {passive:true});
 addEventListener('resize', updateNav);
+addEventListener('hashchange', updateNav);
 updateNav();
 
 const dialog = document.querySelector('#viewer');

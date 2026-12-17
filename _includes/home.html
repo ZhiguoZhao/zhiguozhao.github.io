@@ -1,9 +1,12 @@
 {% assign t = site.data.labels[page.lang] %}
 {% assign icons = site.data.icons %}
-<h1 class="page__title">{{ t.about }}</h1>
-<p class="intro">{{ t.bio }}</p>
+{% assign profile = site.data.profile[page.lang] %}
+<h1 class="page__title">{% include heading.html key="about" %}</h1>
+<div class="intro">
+  {% for paragraph in profile.bio %}<p>{{ paragraph }}</p>{% endfor %}
+</div>
 <section class="interests" aria-labelledby="research-interests">
-  <h2 id="research-interests">{{ t.interests }}</h2>
+  <h2 id="research-interests">{% include heading.html key="interests" %}</h2>
   <ul>
     {% for interest in site.data.interests %}
       <li>{% if page.lang == 'zh' %}{{ interest.zh }}<span>（{{ interest.en }}）</span>{% else %}{{ interest.en }}{% endif %}</li>
@@ -12,7 +15,7 @@
 </section>
 <section id="publications">
   <div class="toolbar">
-    <h2>{{ t.papers }}</h2>
+    <h2>{% include heading.html key="papers" %}</h2>
     <div class="filters" role="group" aria-label="{{ t.papers }}">
       <button data-kind="all" aria-pressed="true">{{ t.all }} <span>{{ site.data.papers | size }}</span></button>
       {% assign kinds = 'conference,journal,preprint' | split: ',' %}
@@ -22,10 +25,25 @@
       {% endfor %}
     </div>
   </div>
-  {% for p in site.data.papers %}
-    {% include publication.html %}
+  {% assign selected = site.data.papers | where_exp: "item", "item.kind != 'preprint'" | group_by: "year" | sort: "name" | reverse %}
+  {% for year in selected %}
+    <div class="paper-group">
+      <h3 class="paper-year">{{ year.name }}</h3>
+      {% for p in year.items %}
+        {% include publication.html %}
+      {% endfor %}
+    </div>
   {% endfor %}
+  {% assign preprints = site.data.papers | where: "kind", "preprint" %}
+  <section id="preprints" class="paper-group">
+    <h2>{% include heading.html key="preprints" %}</h2>
+    {% for p in preprints %}
+      {% include publication.html %}
+    {% endfor %}
+  </section>
 </section>
+{% capture cv %}{% include cv.md %}{% endcapture %}
+<div class="cv">{{ cv | markdownify }}</div>
 <dialog id="viewer" aria-labelledby="caption">
   <button class="close" aria-label="{{ t.close }}">{{ icons.close }}</button>
   <h2 id="caption"></h2>
