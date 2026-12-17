@@ -22,7 +22,7 @@ filterBy(new URLSearchParams(location.search).get('type'));
 
 const [aboutLink, pubsLink] = document.querySelectorAll('.section');
 function updateNav() {
-  const scrolled = publications.getBoundingClientRect().top <= document.querySelector('header').offsetHeight + 8;
+  const scrolled = publications.getBoundingClientRect().top <= document.querySelector('.masthead').offsetHeight + 8;
   (scrolled ? aboutLink : pubsLink).removeAttribute('aria-current');
   (scrolled ? pubsLink : aboutLink).setAttribute('aria-current', 'location');
 }
@@ -77,4 +77,10 @@ copy.onclick = async () => {
     selection.removeAllRanges();
   }
   statusLabel.textContent = copy.dataset.done;
+};
+
+document.querySelector('#theme-toggle button').onclick = () => {
+  const root = document.documentElement;
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
 };

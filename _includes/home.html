@@ -1,0 +1,27 @@
+{% assign t = site.data.labels[page.lang] %}
+{% assign icons = site.data.icons %}
+<h1 class="page__title">{{ t.about }}</h1>
+<p class="intro">{{ t.bio }}</p>
+<section id="publications">
+  <div class="toolbar">
+    <h2>{{ t.papers }}</h2>
+    <div class="filters" role="group" aria-label="{{ t.papers }}">
+      <button data-kind="all" aria-pressed="true">{{ t.all }} <span>{{ site.data.papers | size }}</span></button>
+      {% assign kinds = 'conference,journal,preprint' | split: ',' %}
+      {% for kind in kinds %}
+        {% assign group = site.data.papers | where: "kind", kind %}
+        <button data-kind="{{ kind }}" aria-pressed="false">{{ t[kind] }} <span>{{ group | size }}</span></button>
+      {% endfor %}
+    </div>
+  </div>
+  {% for p in site.data.papers %}
+    {% include publication.html %}
+  {% endfor %}
+</section>
+<dialog id="viewer" aria-labelledby="caption">
+  <button class="close" aria-label="{{ t.close }}">{{ icons.close }}</button>
+  <h2 id="caption"></h2>
+  <img alt="" id="large">
+  <pre tabindex="0"></pre>
+  <button class="copy" data-label="{{ t.copy }}" data-done="{{ t.copied }}">{{ icons.copy }}<span aria-live="polite">{{ t.copy }}</span></button>
+</dialog>

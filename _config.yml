@@ -1,0 +1,18 @@
+title: Zhiguo Zhao
+name: Zhiguo Zhao
+url: https://zhiguozhao.github.io
+baseurl: ""
+site_theme: default
+exclude: [README.md]
+author:
+  name: Zhiguo Zhao
+  avatar: /assets/zhiguo-zhao.webp
+  email: 2410805@tongji.edu.cn
+  github: ZhiguoZhao
+  orcid: 0009-0006-9823-0833
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      author_profile: true

@@ -1,0 +1,33 @@
+{% if p.arxiv %}
+  {% assign url = "https://arxiv.org/abs/" | append: p.arxiv %}
+{% elsif p.doi %}
+  {% assign url = "https://doi.org/" | append: p.doi %}
+{% else %}
+  {% assign url = p.url %}
+{% endif %}
+<article class="{{ p.kind }}" id="{{ p.id }}">
+  <button class="figure" aria-label="{{ t.zoom }} · {{ p.title | escape }}" aria-haspopup="dialog">
+    <img src="/assets/{{ p.id }}.webp" alt="{{ p.title | escape }}" {% if forloop.index > 2 %}loading="lazy"{% endif %}>
+    {{ icons.zoom }}
+  </button>
+  <div class="details">
+    <div class="venue"><b>{{ p.venue }} {{ p.year }}</b>
+      <span>{% if p.arxiv %}arXiv:{{ p.arxiv }}{% elsif p.source == p.venue %}Vol. {{ p.volume }} ({{ p.number }}){% else %}{{ p.source }}{% endif %}{% if p.accepted %} · {{ t.accepted }}{% endif %}</span>
+    </div>
+    <h3><a href="{{ url }}" target="_blank" rel="noopener">{{ p.title | escape }}</a></h3>
+    <p class="authors">
+      {% assign names = p.authors | split: ", " %}
+      {% for name in names %}<span>{% if name == site.name %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% if p.equal and forloop.index <= p.equal %}<sup>†</sup>{% endif %}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}
+      {% if p.equal %}<small>† {{ t.equal }}</small>{% endif %}
+    </p>
+    <p class="summary">{{ p[page.lang] }}</p>
+    <div class="actions">
+      {% if p.arxiv %}<a href="https://arxiv.org/pdf/{{ p.arxiv }}" target="_blank" rel="noopener">{{ icons.file }} PDF</a>{% endif %}
+      <a href="{{ url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.accepted %}{{ t.public }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
+      {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">{{ icons.github }} {{ t.code }}</a>{% endif %}
+      <button class="cite" aria-haspopup="dialog">{{ icons.quote }} BibTeX</button>
+    </div>
+    {% capture bib %}{% include citation.html %}{% endcapture %}
+    <template>{{ bib | strip | escape }}</template>
+  </div>
+</article>

@@ -1,0 +1,17 @@
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="#about">{{ site.title }}</a></li>
+          <li class="masthead__menu-item"><a class="section" href="#about">{{ t.about }}</a></li>
+          <li class="masthead__menu-item"><a class="section" href="#publications">{{ t.papers }}</a></li>
+          <li class="masthead__menu-item switch"><a class="lang" href="{% if page.lang == 'zh' %}/en/{% else %}/{% endif %}">{{ icons.globe }} {{ t.switch }}</a></li>
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <button type="button" aria-label="{{ t.theme }}">{{ icons.moon }}{{ icons.sun }}</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,48 @@
+zh:
+  title: 赵治国 · Zhiguo Zhao | 同济大学
+  about: 个人简介
+  papers: 发表论文
+  switch: English
+  role: 博士研究生
+  school: 同济大学交通学院
+  location: 中国 · 上海
+  bio: 我在同济大学交通学院攻读博士学位，研究车路协同感知与自动驾驶规划。我关注车辆如何利用路侧传感器补充视野，在遮挡和通信延迟下评估风险、选择轨迹。
+  all: 全部
+  conference: 会议
+  journal: 期刊
+  preprint: 预印本
+  accepted: 已录用
+  equal: 共同一作
+  public: 公开稿
+  paper: 论文
+  code: 代码
+  zoom: 放大查看
+  close: 关闭
+  copy: 复制引用
+  copied: 已复制
+  theme: 切换深浅色
+  top: 回到顶部
+en:
+  title: Zhiguo Zhao | Tongji University
+  about: About me
+  papers: Publications
+  switch: 中文
+  role: PhD Student
+  school: Tongji University
+  location: Shanghai, China
+  bio: I am a PhD student in the College of Transportation at Tongji University. I study cooperative perception and planning for autonomous driving, with a focus on how vehicles combine onboard and roadside observations, assess risk and plan trajectories with incomplete information.
+  all: All
+  conference: Conferences
+  journal: Journals
+  preprint: Preprints
+  accepted: Accepted
+  equal: Equal contribution
+  public: Public PDF
+  paper: Paper
+  code: Code
+  zoom: Enlarge
+  close: Close
+  copy: Copy BibTeX
+  copied: Copied
+  theme: Toggle color theme
+  top: Back to top

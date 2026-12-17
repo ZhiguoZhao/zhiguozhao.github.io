@@ -1,0 +1,20 @@
+---
+---
+{% assign t = site.data.labels[page.lang] %}
+{% assign icons = site.data.icons %}
+<!doctype html>
+<html lang="{% if page.lang == 'zh' %}zh-CN{% else %}en{% endif %}">
+  <head>
+    {% include head.html %}
+  </head>
+  <body id="about">
+    {% include masthead.html %}
+    {{ content }}
+    <div class="page__footer">
+      <footer>
+        {% include footer.html %}
+      </footer>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
