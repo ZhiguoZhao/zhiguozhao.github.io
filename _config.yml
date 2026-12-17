@@ -6,7 +6,7 @@ site_theme: default
 exclude: [README.md]
 author:
   name: Zhiguo Zhao
-  avatar: /assets/zhiguo-zhao.webp
+  avatar: /assets/github-avatar.jpg
   email: 2410805@tongji.edu.cn
   github: ZhiguoZhao
   orcid: 0009-0006-9823-0833

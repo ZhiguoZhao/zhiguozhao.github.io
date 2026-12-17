@@ -45,7 +45,7 @@ svg { width: 1.14em; height: 1.14em; vertical-align: -.21em; fill: none; stroke:
 #main { margin-top: 42px }
 #main .page { padding: 0; width: calc(100% - 262px); float: right; margin: 0 }
 #main .sidebar { top: calc(var(--bar) + 32px); position: sticky; float: left; width: 220px; max-height: calc(100vh - var(--bar) - 55px); padding: 0; margin: 0; bottom: auto; overflow: auto; opacity: 1 }
-.author__avatar img { aspect-ratio: 1; object-fit: cover; object-position: 50% 2%; background: white }
+.author__avatar img { aspect-ratio: 1; object-fit: cover; background: white }
 .sidebar .author__name { color: var(--ink); margin: 17px 0 4px; font-size: 23px; line-height: 1.4 }
 .author__name span { font-weight: 500; font-size: 17px; margin-left: 3px; letter-spacing: -.3px }
 .sidebar .author__bio { font-weight: 600; font-size: 14px; margin: 4px 0 10px; color: var(--text) }
