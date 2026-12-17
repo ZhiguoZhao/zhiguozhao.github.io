@@ -6,7 +6,7 @@
   <meta name="description" content="Explore four APLaW-V2X cooperative planning replays with aligned vehicle, roadside and bird’s-eye views.">
   <meta property="og:title" content="APLaW-V2X · Cooperative Planning Demo">
   <meta property="og:description" content="Four replayable scenarios with synchronized vehicle, roadside, and bird’s-eye views.">
-  <meta name="theme-color" content="#f5f7f4">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zhiguozhao.github.io/APLaW-V2X/">
   <meta property="og:image" content="https://zhiguozhao.github.io/APLaW-V2X/assets/posters/mixed-traffic.webp">
@@ -14,30 +14,33 @@
   <meta property="og:image:height" content="336">
   <meta property="og:image:alt" content="Vehicle, roadside, and bird’s-eye views from the mixed traffic replay">
   <link rel="canonical" href="https://zhiguozhao.github.io/APLaW-V2X/">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/demo.css">
+  <link rel="icon" href="assets/mark.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/demo.css?v=2">
   <script src="assets/demo.js" type="module"></script>
   <title>APLaW-V2X · Cooperative Planning Demo</title>
 </head>
 <body>
   <a class="skip" href="#replay">Skip to replay</a>
-  <header>
+  <header class="site-header">
     <div class="container masthead">
-      <a class="brand" href="#main"><img src="assets/mark.svg" width="30" height="30" alt=""> APLaW-V2X</a>
-      <nav aria-label="Project links">
-        <a href="https://zhiguozhao.github.io/en/#aplaw">Author page ↗</a>
+      <a class="brand" href="#main"><img src="assets/mark.svg?v=2" width="29" height="27" alt=""> APLaW-V2X</a>
+      <nav aria-label="Project sections">
+        <a href="#replay">Replay</a>
+        <a href="#method">Method</a>
       </nav>
+      <a class="author-link" href="https://zhiguozhao.github.io/en/#aplaw">Author page ↗</a>
     </div>
   </header>
-  <main id="main" class="container">
-    <section class="intro">
-      <p class="eyebrow">DAIR-V2X-Seq · Cooperative planning</p>
-      <h1>APLaW-V2X</h1>
-      <p class="paper-title">Asynchronous Persistent Latent Worlds for Cooperative Generative Planning</p>
-      <p>Watch how the vehicle’s plan changes across four recorded traffic scenarios. Each replay aligns the vehicle camera, roadside camera, and bird’s-eye view of the next 4.5 seconds of planned motion.</p>
+  <main id="main">
+    <section class="intro" aria-labelledby="project-title">
+      <div class="container">
+        <h1 id="project-title"><img src="assets/mark.svg?v=2" width="96" height="88" alt=""> <span>APLaW<span class="title-accent">-</span>V2X</span></h1>
+        <p class="project-subtitle">Asynchronous Persistent Latent Worlds for Cooperative Generative Planning</p>
+        <p class="intro-copy">Explore four DAIR-V2X-Seq replays with aligned vehicle, roadside, and bird’s-eye views. Each frame shows the vehicle’s planned motion over the next 4.5 seconds.</p>
+      </div>
     </section>
 
-    <section class="viewer" id="replay" aria-labelledby="viewer-title">
+    <section class="viewer container" id="replay" aria-labelledby="viewer-title">
       <div class="viewer-title"><h2 id="viewer-title">Trajectory replay</h2><p>60 frames per scene · 10 FPS playback</p></div>
       <div class="scene-tabs" role="tablist" aria-label="Traffic scenarios">
         <button type="button" role="tab" id="scene-0" aria-controls="scene-panel" aria-selected="true">Mixed traffic</button>
@@ -81,7 +84,7 @@
       </div>
     </section>
 
-    <section class="scene-summary" aria-labelledby="scene-title">
+    <section class="scene-summary container" aria-labelledby="scene-title">
       <div>
         <p class="eyebrow">Selected scene</p>
         <h2 id="scene-title">Mixed traffic</h2>
@@ -96,7 +99,7 @@
       </div>
     </section>
 
-    <section class="paper-context" aria-labelledby="context-title">
+    <section class="method-context container" id="method" aria-labelledby="context-title">
       <div>
         <p class="eyebrow">About the method</p>
         <h2 id="context-title">Planning with delayed roadside observations</h2>
