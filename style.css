@@ -177,6 +177,7 @@ dialog .copy svg { margin-right: 6px }
   color: var(--ink);
 }
 #news p { margin: 0; font-size: 15px; line-height: 1.8; text-wrap: pretty }
+#news p + p { margin-top: 5px }
 #news time { display: inline-block; margin-right: 6px; color: var(--dim); font-variant-numeric: tabular-nums }
 #news a, #news strong { font-weight: 650; white-space: nowrap }
 #news a { color: var(--blue); text-underline-offset: 3px }
