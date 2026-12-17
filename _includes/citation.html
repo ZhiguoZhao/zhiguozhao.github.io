@@ -1,16 +1,18 @@
 @{% case p.kind %}{% when "conference" %}inproceedings{% when "journal" %}article{% else %}misc{% endcase %}{{ '{' }}{% if p.id == 'sensors' %}li{% else %}zhao{% endif %}{{ p.year }}{{ p.id }},
-  title = {{ '{{' }}{{ p.title }}}},
-  author = {{ '{' }}{{ p.authors | replace: ', ', ' and ' }}},
+  title = {{ '{{' }}{{ paper_title }}}},
+  author = {{ '{' }}{{ author_list | replace: ', ', ' and ' }}},
   year = {{ '{' }}{{ p.year }}},
 {% if p.arxiv %}  eprint = {{ '{' }}{{ p.arxiv }}},
   archivePrefix = {arXiv},
   url = {{ '{' }}{{ url }}}
 {% else %}{% if p.kind == 'conference' %}  booktitle = {{ '{' }}{{ p.source }} ({{ p.venue }})},
-{% else %}  journal = {{ '{' }}{{ p.source }}},
-  volume = {{ '{' }}{{ p.volume }}},
+{% else %}  journal = {{ '{' }}{{ journal_name }}},
+{% if p.volume %}  volume = {{ '{' }}{{ p.volume }}},
   number = {{ '{' }}{{ p.number }}},
-{% endif %}{% if p.pages %}  pages = {{ '{' }}{{ p.pages }}},
+{% endif %}{% endif %}{% if p.pages %}  pages = {{ '{' }}{{ p.pages }}},
 {% endif %}{% if p.accepted %}  note = {Accepted},
+  url = {{ '{' }}{{ url }}}
+{% elsif p.online_first %}  note = {{ '{' }}{{ t.online_first }}, {{ p.online_first }}},
   url = {{ '{' }}{{ url }}}
 {% else %}  doi = {{ '{' }}{{ p.doi }}}
 {% endif %}{% endif %}}

@@ -230,7 +230,7 @@ dialog .copy svg { margin-right: 6px }
 .cv li { line-height: 1.65; margin-bottom: .45em }
 .cv li ul { margin-bottom: .9em }
 .cv li li { margin-bottom: .15em }
-.cv li strong { display: inline-block; text-wrap: balance; color: var(--ink) }
+.cv li strong { display: block; text-wrap: balance; color: var(--ink) }
 .cv .period { white-space: nowrap }
 .cv li li { text-wrap: pretty }
 .greedy-nav .nav-section a { margin-inline: 14px }

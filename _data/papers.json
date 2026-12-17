@@ -35,6 +35,17 @@
     "en": "BELT-Fusion uses Bayesian evidential learning to model uncertainty from localization errors, asynchronous measurements and differences between models. It uses these estimates to combine perceptions from multiple agents more reliably."
   },
   {
+    "id": "fact", "kind": "journal", "venue": "中国公路学报", "year": 2026,
+    "source": "China Journal of Highway and Transport", "online_first": "2026-11-04",
+    "title": "A Health Monitoring and Deviation Diagnosis Method for Roadside Perception Units",
+    "title_zh": "路侧感知单元健康监测与偏差诊断方法",
+    "authors": "Zhiguo Zhao, Yonglin Zhan, Cong Zhao, Chenglong Liu, Yuchuan Du, Yuxiong Ji",
+    "authors_zh": "赵治国, 战永林, 赵聪, 刘成龙, 杜豫川, 暨育雄", "corresponding": 6,
+    "url": "https://link.cnki.net/urlid/61.1313.u.20261103.1612.006",
+    "zh": "提出基于车辆众包探针的路侧感知单元健康监测与偏差诊断方法（FACT-Trigger），利用自然过车车辆提供外部参照，在无需真实故障类型标签训练的条件下，实现时间同步偏差、空间同步偏差及复合偏差的检测与诊断。",
+    "en": "FACT-Trigger uses observations from passing vehicles as an external reference to monitor roadside perception units. It detects and diagnoses temporal, spatial and combined synchronization errors without training on labeled real-world fault types."
+  },
+  {
     "id": "evmvx", "kind": "conference", "venue": "ITSC", "year": 2025,
     "source": "IEEE 28th International Conference on Intelligent Transportation Systems", "pages": "1989--1996",
     "title": "EvMVX-Net: Uncertainty-aware 3D Object Detection via Evidential Regression and Mixture of Normal-inverse Gamma Distributions",

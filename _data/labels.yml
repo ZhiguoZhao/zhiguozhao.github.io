@@ -16,6 +16,8 @@ zh:
   journal: 期刊
   preprint: 预印本
   accepted: 已录用
+  online_first: 网络首发
+  corresponding: 通讯作者
   equal: 表示共同第一作者。
   final_pdf: 最终版 PDF
   paper: 论文
@@ -43,6 +45,8 @@ en:
   journal: Journals
   preprint: Preprints
   accepted: Accepted
+  online_first: Online first
+  corresponding: Corresponding author
   equal: Equal first authorship.
   final_pdf: Final PDF
   paper: Paper

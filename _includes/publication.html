@@ -7,19 +7,32 @@
 {% else %}
   {% assign url = p.url %}
 {% endif %}
+{% assign paper_title = p.title %}
+{% assign author_list = p.authors %}
+{% assign journal_name = p.source %}
+{% assign subtitle = p.title_zh %}
+{% assign separator = ", " %}
+{% if page.lang == "zh" and p.title_zh %}
+  {% assign paper_title = p.title_zh %}
+  {% assign subtitle = p.title %}
+  {% assign author_list = p.authors_zh %}
+  {% assign journal_name = p.venue %}
+  {% assign separator = "，" %}
+{% endif %}
 <article class="{{ p.kind }}" id="{{ p.id }}">
-  <button class="figure" aria-label="{{ t.zoom }} · {{ p.title | escape }}" aria-haspopup="dialog">
-    <img src="/assets/{{ p.id }}.webp" alt="{{ p.title | escape }}" {% if p.id != 'trace' %}loading="lazy"{% endif %}>
+  <button class="figure" aria-label="{{ t.zoom }} · {{ paper_title | escape }}" aria-haspopup="dialog">
+    <img src="/assets/{{ p.id }}.webp" alt="{{ paper_title | escape }}" {% if p.id != 'trace' %}loading="lazy"{% endif %}>
     {{ icons.zoom }}
   </button>
   <div class="details">
     <div class="venue"><b>{% if p.venue == 'ITSC' %}IEEE {% endif %}{{ p.venue }}{% if p.venue == 'AAAI' or p.arxiv %} {{ p.year }}{% endif %}</b>
-      <span>{% if p.arxiv %}arXiv:{{ p.arxiv }}{% elsif p.kind == 'journal' %}{{ p.source }}, {{ p.volume }}({{ p.number }}), {{ p.pages | replace: '--', '–' }}, {{ p.year }}.{% else %}{{ p.source }} ({{ p.venue }}), {{ p.year }}.{% endif %}{% if p.accepted %} · {{ t.accepted }}{% endif %}</span>
+      <span>{% if p.arxiv %}arXiv:{{ p.arxiv }}{% elsif p.online_first %}{{ p.source }}, {{ p.year }} · {{ t.online_first }}{% elsif p.kind == 'journal' %}{{ p.source }}, {{ p.volume }}({{ p.number }}), {{ p.pages | replace: '--', '–' }}, {{ p.year }}.{% else %}{{ p.source }} ({{ p.venue }}), {{ p.year }}.{% endif %}{% if p.accepted %} · {{ t.accepted }}{% endif %}</span>
     </div>
-    <h3><a href="{{ url }}" target="_blank" rel="noopener">{{ p.title | escape }}</a></h3>
+    <h3><a href="{{ url }}" target="_blank" rel="noopener">{{ paper_title | escape }}</a></h3>
+    {% if subtitle %}<p class="subtitle"><em>{{ subtitle | escape }}</em></p>{% endif %}
     <p class="authors">
-      {% assign names = p.authors | split: ", " %}
-      {% for name in names %}<span>{% if name == site.name %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% if p.equal and forloop.index <= p.equal %}<sup>†</sup>{% endif %}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}
+      {% assign names = author_list | split: ", " %}
+      {% for name in names %}<span>{% if name == site.name or name == '赵治国' %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% if p.equal and forloop.index <= p.equal %}<sup>†</sup>{% endif %}{% if p.corresponding == forloop.index %}<sup title="{{ t.corresponding }}">*</sup>{% endif %}</span>{% unless forloop.last %}{{ separator }}{% endunless %}{% endfor %}
       {% if p.equal %}<small>† {{ t.equal }}</small>{% endif %}
     </p>
     <p class="summary">{{ p[page.lang] }}</p>
