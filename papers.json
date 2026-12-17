@@ -1,0 +1,63 @@
+[
+  {
+    "id": "trace", "kind": "conference", "venue": "AAAI", "year": 2027,
+    "source": "AAAI Conference on Artificial Intelligence", "accepted": true,
+    "title": "TRACE-VLA: Trajectory-Indexed Grounding and Evidential Reasoning for Vision-Language-Action Planning",
+    "authors": "Zhiguo Zhao, Kun Chen, Xiaoxi Hu, Cairong Zhao, Cong Zhao, Yuxiong Ji",
+    "url": "https://zhaocong828.github.io/files/trace_vla_aaai.pdf",
+    "zh": "将候选轨迹上的每个路点与车辆、道路和场景信息对应起来，区分行驶风险与判断的不确定性。",
+    "en": "TRACE-VLA links each waypoint to agents, map features and scene cues so the planner can distinguish driving risk from uncertainty in its assessment."
+  },
+  {
+    "id": "gap2co", "kind": "preprint", "venue": "arXiv", "year": 2026,
+    "arxiv": "2611.35484",
+    "title": "Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction",
+    "authors": "Zhiguo Zhao, Peitong Wu, Siyi Yan, Xiaoxi Hu, Kun Chen, Cong Zhao, Cairong Zhao, Yuchuan Du, Yuxiong Ji",
+    "zh": "先利用历史观测补全三维场景，再预测哪些区域最需要邻车补充信息，在通信预算内按需协作。",
+    "en": "Gap2Co uses past observations to complete the 3D scene, then requests evidence from nearby vehicles where it can most improve occupancy prediction."
+  },
+  {
+    "id": "aplaw", "kind": "preprint", "venue": "arXiv", "year": 2026,
+    "arxiv": "2611.35487",
+    "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
+    "authors": "Zhiguo Zhao, Siyi Yan, Peitong Wu, Xiaoxi Hu, Kun Chen, Cong Zhao, Cairong Zhao, Yuchuan Du, Yuxiong Ji",
+    "zh": "将延迟到达的路侧观测按采集时刻写回历史状态，再推演至当前时刻，为车辆生成行驶轨迹。",
+    "en": "APLaW-V2X inserts delayed roadside observations at their capture time and replays the updated world state forward to plan the vehicle’s next trajectory."
+  },
+  {
+    "id": "belt", "kind": "journal", "venue": "T-ITS", "year": 2026,
+    "source": "IEEE Transactions on Intelligent Transportation Systems", "volume": "27", "number": "1", "pages": "725--741",
+    "title": "BELT-Fusion: Bayesian Evidential Late Fusion for Trustworthy V2X Perception",
+    "authors": "Zhiguo Zhao, Cong Zhao, Kun Chen, Yuxiong Ji, Yuchuan Du",
+    "doi": "10.1109/TITS.2025.3625597", "code": "https://github.com/ZhiguoZhao/BELT-Fusion",
+    "zh": "同时估计单车感知和多源融合的不确定性，在定位误差和通信延迟下动态调整各方检测结果的权重。",
+    "en": "BELT-Fusion estimates uncertainty for each agent and across agents to reweight detections under localization errors and communication delays."
+  },
+  {
+    "id": "evmvx", "kind": "conference", "venue": "ITSC", "year": 2025,
+    "source": "IEEE 28th International Conference on Intelligent Transportation Systems", "pages": "1989--1996",
+    "title": "EvMVX-Net: Uncertainty-Aware 3D Object Detection via Evidential Regression and Mixture of Normal-Inverse Gamma Distributions",
+    "authors": "Zhiguo Zhao, Cong Zhao, Kun Chen, Xiaoxi Hu, Yuhuan Du, Yuxiong Ji",
+    "doi": "10.1109/ITSC60802.2025.11423007",
+    "zh": "分别估计激光雷达分支与多模态分支的预测不确定性，结合两者的检测结果，提升三维目标定位精度。",
+    "en": "EvMVX-Net estimates uncertainty in a LiDAR branch and a multimodal branch, then combines their predictions for more precise 3D object detection."
+  },
+  {
+    "id": "sensors", "kind": "journal", "venue": "Sensors", "year": 2023,
+    "source": "Sensors", "volume": "23", "number": "23", "pages": "9527",
+    "title": "Automatic Roadside Camera Calibration with Transformers",
+    "authors": "Yong Li, Zhiguo Zhao, Yunli Chen, Xiaoting Zhang, Rui Tian", "equal": 2,
+    "doi": "10.3390/s23239527",
+    "zh": "用 Transformer 联合提取道路场景和车辆的几何与语义特征，通过检测消失点自动标定路侧相机。",
+    "en": "A Transformer combines geometric and semantic cues from vehicles and road scenes to detect vanishing points and calibrate roadside cameras automatically."
+  },
+  {
+    "id": "geofig", "kind": "conference", "venue": "ITSC", "year": 2023,
+    "source": "IEEE 26th International Conference on Intelligent Transportation Systems", "pages": "3633--3640",
+    "title": "A Spatial Alignment Framework Using Geolocation Cues for Roadside Multi-View Multi-Sensor Fusion",
+    "authors": "Zhiguo Zhao, Yong Li, Yunli Chen, Xiaoting Zhang, Rui Tian",
+    "doi": "10.1109/ITSC57777.2023.10421965",
+    "zh": "以车辆的地理位置为共同参照，将路口多个相机和激光雷达的观测对齐到同一坐标系。",
+    "en": "Vehicle geolocations provide a shared reference for aligning observations from roadside cameras and LiDAR sensors across an intersection."
+  }
+]

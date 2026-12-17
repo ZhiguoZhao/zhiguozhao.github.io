@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 288" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+ <linearGradient id="glass" x2=".9" y2=".4"><stop stop-color="#d8ebff"/><stop offset=".45" stop-color="#f7fcff"/><stop offset="1" stop-color="#b5d4fc"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#d2e7fc"/><stop offset="1" stop-color="#f7fcff"/></linearGradient>
+ <linearGradient id="flow"><stop stop-color="#87bfff"/><stop offset="1" stop-color="#257cff"/></linearGradient>
+ <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#3374cc"/><stop offset="1" stop-color="#9bceff"/></linearGradient>
+ <pattern id="slats" width="10" height="5" patternUnits="userSpaceOnUse"><path stroke="#83b2e8" stroke-width=".7" d="M0 0h10"/></pattern>
+ <pattern id="wall" width="6" height="7" patternUnits="userSpaceOnUse"><path stroke="#81ade6" opacity=".55" stroke-width="1.5" d="M2 1v4M5 1v4"/></pattern>
+ <g id="tower" stroke="#8bb6e9" stroke-width=".8"><path fill="#eff7ff" d="M0 0v-55l13-6 9 4v57"/><path fill="url(#wall)" d="M0 0v-55l13-6v61"/><path d="M13-61v60M1-50l12-5 8 3M1-26l12-3 8 1"/></g>
+ <g id="sphere"><circle r="16" fill="url(#glass)"/><path d="M-15-6q14 5 30 0M-16 0q14 6 32 0M-15 6q14 5 30 0M-11 11q11 4 22 0"/><ellipse rx="8" ry="16"/></g>
+ <g id="car" stroke="#397aca" stroke-width="1.3">
+  <ellipse cx="3" cy="4" rx="55" ry="5" stroke="none" fill="#7caeea" opacity=".4"/>
+  <path fill="#3f75ab" d="M-47-9v9q1 7 9 5l5-2 1-9m66-1v8q2 5 9 4l5-2v-13"/>
+  <path fill="#eaf5ff" d="M-49-4l-1-21 7-5 10-15q3-4 18-4h28q17 0 21 6l9 13 6 5 1 19-3 5q-44 5-94 0Z"/>
+  <path fill="url(#shade)" d="M-39-30l9-13q2-2 16-2h30q13 0 15 3l8 12q-39 3-78 0Z"/>
+  <path d="M-42-30l-9-4q-5 1-4 5l10 2m88-3 9-4q5 1 4 5l-10 2M-46-24q45 6 92 0M-46-7q35 5 92 0" fill="#b1d5f9"/>
+  <path stroke="#265fae" stroke-width="3" d="M-45-22l21 3 5 3m65-6-21 3-5 3M-44-5q40 4 88 0"/>
+  <rect x="-10" y="-16" width="20" height="6" rx="1" fill="#97c4f9"/><rect x="-8" y="-54" width="16" height="5" rx="2" fill="#badaff"/>
+ </g>
+ <g id="node" stroke="#4389e9"><circle r="9" fill="#6facff" fill-opacity=".13" stroke-opacity=".4"/><circle r="4" fill="#4e95f6" stroke="white" stroke-width="1.6"/></g>
+</defs>
+<g opacity=".6" stroke="#aed0f5" stroke-width=".8">
+ <path d="M100 168h486M35 198h583M55 184h557M97 131h102m203-48h117M90 174v35m43-95v99m140-166v166m230-186v184m30-135v147"/>
+ <circle cx="297" cy="183" r="147" stroke-dasharray="2 6"/>
+ <circle cx="297" cy="183" r="112" stroke-dasharray="2 5"/>
+</g>
+<g opacity=".52" fill="#c2dffd">
+ <path d="M0 210v-20h46v-18h9v10h18v-23h20v22h9v-43h24v23h5v-9h27v-22h17v22h28v-40h7v-7h7v8h7v63h13v-40h26v-20h21v-14h14v27h19v-6h36v40h21v-55h17v64h18v-24h46v-26h23v36h5v-42h26v26h12v-19h17v-27h11v6h7v19h27v38h13v-23h15v-9h10v-16h10v99Z"/>
+</g>
+<g opacity=".72">
+<use href="#tower" transform="translate(62 207) scale(.84 .62)"/><use href="#tower" transform="translate(97 207) scale(.86 .9)"/>
+<use href="#tower" transform="translate(131 206) scale(1.3 1.42)"/><use href="#tower" transform="translate(165 206) scale(1.1 .91)"/>
+<use href="#tower" transform="translate(217 206) scale(1.35 1.4)"/><use href="#tower" transform="translate(263 206) scale(.98 1.8)"/>
+<use href="#tower" transform="translate(306 206) scale(1.4 1.3)"/><use href="#tower" transform="translate(458 206) scale(1.4 1.5)"/>
+<use href="#tower" transform="translate(504 206) scale(1.44 1.3)"/><use href="#tower" transform="translate(559 206) scale(.96 1.26)"/>
+</g>
+<g stroke="#6299d8" stroke-width="1" opacity=".88">
+ <!-- Shanghai World Financial Center -->
+ <path d="M347 199l12-132h32l8 132Z M366 74h19l-2 19h-14Z" fill-rule="evenodd" fill="url(#glass)"/>
+ <path d="M359 68l12 28-19 102m39-130-8 28 14 101m-27-100h13M352 195l34-96m-16-6 19 100"/>
+ <!-- Jin Mao Tower -->
+ <path fill="url(#glass)" d="M310 200v-51h4v-19h4v-16h3v-11h4V90h4v-8h5v8h4v13h4v11h3v16h4v19h4v51Z"/>
+ <path fill="url(#slats)" d="M316 199v-47l8-42h4V92h7v18h4l8 42v47Z"/>
+ <path d="M331 68v14m-1 9v109m5-85v85m-14-73v72m21-67v67"/>
+ <!-- Shanghai Tower -->
+ <path fill="url(#glass)" d="M389 202Q414 135 409 38q16-12 29-9c2 29 13 61 14 88s-4 66 5 85Z"/>
+ <path d="M409 38q18 0 29-9M410 43q18-1 29-8M392 200q35-64 46-170M419 201q24-68 25-131m-48 107q24-73 21-139m16-5q-8 103-35 163m50 3q-7-48 3-91"/>
+ <path fill="url(#slats)" d="M412 43l25-8q4 71-35 149Z" stroke="none"/>
+ <!-- Oriental Pearl -->
+ <g transform="translate(201 0)">
+ <path d="M0 31v48m-2-31v31m4-31v31m-7 4v115m10-115v115m-7-119v119m4-119v119M-3 146l-26 56h7l21-53m5-3 25 56h-7L1 149" fill="#cfe4fc"/>
+ <use href="#sphere" transform="translate(0 82) scale(.33)"/>
+ <use href="#sphere" transform="translate(0 109) scale(.75)"/>
+ <use href="#sphere" transform="translate(0 157) scale(1.08)"/>
+ <path d="M-6 126H6m-12 6H6m-12 5H6M-20 201l20-29 20 29"/>
+ </g>
+</g>
+<g opacity=".87"><use href="#tower" transform="translate(288 206) scale(1.2 .8)"/><use href="#tower" transform="translate(362 206) scale(1.3 .94)"/><use href="#tower" transform="translate(435 206) scale(1.1 1.1)"/></g>
+<path fill="#bfdbfa" d="M0 202H620v48H0Z"/>
+<g stroke="#78a9e6"><path fill="url(#road)" d="M0 289q407-69 205-92h61q117 8 372 92Z"/>
+<path d="M134 288q269-66 86-91m36 0q102 10 257 91" stroke-width="2" stroke="#fff"/>
+<path d="M243 288q189-64-8-91m125 91q26-74-114-91" stroke-dasharray="18 11" stroke-width="3" stroke="white"/>
+<path d="M0 263q361-30 205-67m65 0q134 4 355 72M0 259q361-30 205-67m65 0q134 4 355 72" stroke-width="1.3"/>
+<path d="M130 245v9m40-14v8m19-13v8m296-16v11m33-2v12m40-1v13"/></g>
+<path d="M183 288C389 230 310 210 235 198M283 288Q350 244 313 222" stroke="url(#flow)" stroke-width="1.8"/>
+<path d="M187 288C390 230 310 210 235 198L313 222Q350 244 283 288" fill="#a0ceff" opacity=".48"/>
+<use href="#car" transform="translate(222 211) scale(.27)"/><use href="#car" transform="translate(340 218) scale(.38)"/>
+<use href="#car" transform="translate(303 247) scale(.77)"/>
+<g stroke="#478ff0" stroke-width="1.1">
+ <path d="M232 172q20-36 68-12" stroke-dasharray="3 5"/>
+ <path d="M110 166Q176 56 304 206Q386 42 521 155M222 198q32-73 80 7m39-10q-21-29-38 10" stroke-dasharray="4 4"/>
+ <path d="M293 194q10-9 20 0m-25-5q15-13 30 0m-35-5q20-17 40 0" stroke-width="2"/>
+ <path d="M249 207v-12h13m84 0h11v12m0 35v12h-12m-83 0h-13v-12" stroke-width="1.8"/>
+</g>
+<use href="#node" x="110" y="166"/><use href="#node" x="185" y="122"/><use href="#node" x="392" y="110"/><use href="#node" x="521" y="155"/>
+</svg>
