@@ -12,7 +12,7 @@
   },
   {
     "id": "aplaw", "kind": "preprint", "venue": "arXiv", "year": 2026,
-    "paper_hidden": true,
+    "arxiv": "2611.35487",
     "demo": "/APLaW-V2X/",
     "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
     "authors": "Zhiguo Zhao, Siyi Yan, Peitong Wu, Xiaoxi Hu, Kun Chen, Cong Zhao, Cairong Zhao, Yuchuan Du, Yuxiong Ji",

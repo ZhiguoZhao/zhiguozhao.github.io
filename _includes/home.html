@@ -17,11 +17,14 @@
 <section id="news" aria-labelledby="news-heading">
   <h2 id="news-heading">{% include heading.html key="news" %}</h2>
   {% assign gap2co = site.data.papers | where: "id", "gap2co" | first %}
+  {% assign aplaw = site.data.papers | where: "id", "aplaw" | first %}
   <p>
     <time datetime="2026-11-26">{% if page.lang == 'zh' %}2026.11.26{% else %}Nov 26, 2026{% endif %}</time>
-    {% if page.lang == 'zh' %}我们的预印本{% else %}Our preprint{% endif %}
+    {% if page.lang == 'zh' %}我们的预印本{% else %}Our preprints{% endif %}
     <a href="https://arxiv.org/abs/{{ gap2co.arxiv }}" target="_blank" rel="noopener" title="{{ gap2co.title | escape }}">Gap2Co</a>
-    {% if page.lang == 'zh' %}已上传至 arXiv。{% else %}is available on arXiv.{% endif %}
+    {% if page.lang == 'zh' %}和{% else %}and{% endif %}
+    <a href="https://arxiv.org/abs/{{ aplaw.arxiv }}" target="_blank" rel="noopener" title="{{ aplaw.title | escape }}">APLaW-V2X</a>
+    {% if page.lang == 'zh' %}均已上传至 arXiv。{% else %}are available on arXiv.{% endif %}
   </p>
   <p>
     <time datetime="2026-11">{% if page.lang == 'zh' %}2026.11{% else %}Nov 2026{% endif %}</time>
