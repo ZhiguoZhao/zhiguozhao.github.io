@@ -15,7 +15,7 @@
   <meta property="og:image:alt" content="Vehicle, roadside, and bird’s-eye views from the mixed traffic replay">
   <link rel="canonical" href="https://zhiguozhao.github.io/APLaW-V2X/">
   <link rel="icon" href="assets/mark.svg?v=2" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/demo.css?v=2">
+  <link rel="stylesheet" href="assets/demo.css?v=3">
   <script src="assets/demo.js" type="module"></script>
   <title>APLaW-V2X · Cooperative Planning Demo</title>
 </head>
@@ -28,7 +28,10 @@
         <a href="#replay">Replay</a>
         <a href="#method">Method</a>
       </nav>
-      <a class="author-link" href="https://zhiguozhao.github.io/en/#aplaw">Author page ↗</a>
+      <div class="project-links">
+        <a href="https://arxiv.org/abs/2611.35487">Paper ↗</a>
+        <a href="https://zhiguozhao.github.io/en/#aplaw">Author page ↗</a>
+      </div>
     </div>
   </header>
   <main id="main">
@@ -104,7 +107,13 @@
         <p class="eyebrow">About the method</p>
         <h2 id="context-title">Planning with delayed roadside observations</h2>
       </div>
-      <p>APLaW-V2X maintains a persistent latent world state. Source-Time Replay incorporates a delayed roadside message at its capture time and propagates the update to the current planning state. The roadside encoder transmits compact tokens for trajectory planning.</p>
+      <div>
+        <p>APLaW-V2X maintains a persistent latent world state. Source-Time Replay incorporates a delayed roadside message at its capture time and propagates the update to the current planning state. The roadside encoder transmits compact tokens for trajectory planning.</p>
+        <p class="paper-links">
+          <a href="https://arxiv.org/abs/2611.35487">arXiv ↗</a>
+          <a href="https://arxiv.org/pdf/2611.35487">PDF ↗</a>
+        </p>
+      </div>
     </section>
   </main>
   <footer class="container">

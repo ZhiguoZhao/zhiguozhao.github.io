@@ -30,8 +30,8 @@ button { cursor: pointer; }
 .brand { display: inline-flex; align-items: center; gap: 6px; width: fit-content; font-size: 1.04rem; font-weight: 790; letter-spacing: -.04em; white-space: nowrap; }
 .brand img { display: block; }
 .site-header nav { display: flex; gap: clamp(16px, 3vw, 35px); }
-.site-header nav a, .author-link { display: inline-flex; align-items: center; padding-block: 8px; color: var(--muted); font-size: .86rem; font-weight: 610; white-space: nowrap; }
-.author-link { justify-self: end; }
+.site-header nav a, .project-links a { display: inline-flex; align-items: center; padding-block: 8px; color: var(--muted); font-size: .86rem; font-weight: 610; white-space: nowrap; }
+.project-links { display: flex; justify-self: end; gap: 16px; }
 .site-header a:hover { color: var(--blue); }
 
 .intro { text-align: center; background: url("hero-trajectories.svg") center / 100% 100% no-repeat, linear-gradient(#f5f8ff, white); padding-block: 39px 30px; }
@@ -93,6 +93,7 @@ button { cursor: pointer; }
 .scene-metrics dd { color: var(--ink); font-size: 1.5rem; font-weight: 770; line-height: 1.23; margin: 0; font-variant-numeric: tabular-nums; }
 .scene-metrics dd span { font-size: .65em; }
 .method-context { align-items: center; }
+.paper-links { display: flex; gap: 14px; margin-top: 7px; font-size: .86rem; font-weight: 600; }
 footer { padding-block: 16px 26px; font-size: .8rem; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 
 @media (max-width: 680px) {
@@ -102,7 +103,8 @@ footer { padding-block: 16px 26px; font-size: .8rem; display: flex; justify-cont
   .brand { font-size: .83rem; gap: 4px; }
   .brand img { width: 24px; height: auto; }
   .site-header nav { gap: 9px; }
-  .site-header nav a, .author-link { font-size: .73rem; }
+  .project-links { gap: 8px; }
+  .site-header nav a, .project-links a { font-size: .73rem; }
   .intro { padding-block: 25px 20px; }
   .intro-copy { font-size: .87rem; }
   .viewer { padding: 11px; }

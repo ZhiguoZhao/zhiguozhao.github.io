@@ -30,7 +30,7 @@
     <time datetime="2026-11">{% if page.lang == 'zh' %}2026.11{% else %}Nov 2026{% endif %}</time>
     <span aria-hidden="true">🎉</span>
     {% if page.lang == 'zh' %}我们的论文{% else %}Our work{% endif %}
-    <a href="{{ trace.pdf | relative_url }}" target="_blank" rel="noopener" title="{{ trace.title | escape }} (PDF)">TRACE-VLA</a>
+    <a href="{{ trace.project | relative_url }}" title="{{ trace.title | escape }}">TRACE-VLA</a>
     {% if page.lang == 'zh' %}已被 <strong>AAAI 2027</strong> 录用！{% else %}has been accepted to <strong>AAAI 2027</strong>!{% endif %}
   </p>
 </section>

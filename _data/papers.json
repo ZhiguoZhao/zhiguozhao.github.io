@@ -4,7 +4,7 @@
     "source": "The 41st AAAI Conference on Artificial Intelligence", "accepted": true,
     "title": "TRACE-VLA: Trajectory-Indexed Grounding and Evidential Reasoning for Vision-Language-Action Planning",
     "authors": "Zhiguo Zhao, Kun Chen, Xiaoxi Hu, Cairong Zhao, Cong Zhao, Yuxiong Ji",
-    "pdf": "/files/TRACE-VLA.pdf",
+    "paper_hidden": true,
     "code": "https://github.com/ZhiguoZhao/TRACE-VLA",
     "project": "/TRACE-VLA/",
     "zh": "提出面向自动驾驶视觉语言动作模型的可信规划框架，通过轨迹点级场景证据关联、证据风险推理与不确定性引导的轨迹规划，提升复杂交通环境下的决策可靠性。",

@@ -25,13 +25,9 @@
     {{ icons.zoom }}
   </button>
   <div class="details">
-    {% if p.paper_hidden %}
-    <div class="venue"><b>{{ t.preprint }} {{ p.year }}</b></div>
-    {% else %}
     <div class="venue"><b>{% if p.venue == 'ITSC' %}IEEE {% endif %}{{ p.venue }}{% if p.venue == 'AAAI' or p.arxiv %} {{ p.year }}{% endif %}</b>
       <span>{% if p.arxiv %}arXiv:{{ p.arxiv }}{% elsif p.online_first %}{{ p.source }}, {{ p.year }} · {{ t.online_first }}{% elsif p.kind == 'journal' %}{{ p.source }}, {{ p.volume }}({{ p.number }}), {{ p.pages | replace: '--', '–' }}, {{ p.year }}.{% else %}{{ p.source }} ({{ p.venue }}), {{ p.year }}.{% endif %}{% if p.accepted %} · {{ t.accepted }}{% endif %}</span>
     </div>
-    {% endif %}
     <h3>{% if p.paper_hidden %}{{ paper_title | escape }}{% else %}<a href="{{ url }}" target="_blank" rel="noopener">{{ paper_title | escape }}</a>{% endif %}</h3>
     {% if subtitle %}<p class="subtitle"><em>{{ subtitle | escape }}</em></p>{% endif %}
     <p class="authors">
