@@ -95,6 +95,10 @@ button { cursor: pointer; }
 .method-context { align-items: center; }
 .paper-links { display: flex; gap: 14px; margin-top: 7px; font-size: .86rem; font-weight: 600; }
 footer { padding-block: 16px 26px; font-size: .8rem; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.visitor-stats { flex: 0 0 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding-bottom: 14px; color: var(--muted); }
+.visitor-stats iframe { flex: 0 0 216px; border: 0; }
+.visitor-stats h2 { margin-bottom: 6px; font-size: 1rem; letter-spacing: 0; }
+.visitor-stats p { max-width: 45ch; margin-top: 8px; }
 
 @media (max-width: 680px) {
   .container { width: calc(100% - 28px); }
