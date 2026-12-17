@@ -29,6 +29,7 @@ zh:
   copied: 已复制
   theme: 切换深浅色
   top: 回到顶部
+  site_views: 首页访问量
 en:
   title: Zhiguo Zhao | Tongji University
   about: About Me
@@ -60,3 +61,4 @@ en:
   copied: Copied
   theme: Toggle color theme
   top: Back to top
+  site_views: Homepage views

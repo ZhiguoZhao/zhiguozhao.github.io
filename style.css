@@ -85,6 +85,7 @@ article { display: grid; grid-template-columns: 32% minmax(0,1fr); gap: 26px; al
 .details a:hover, .actions button:hover { text-decoration: underline; text-underline-offset: 3px }
 .page__footer { position: static; margin-top: 38px; border-top-color: var(--line) }
 .page__footer-copyright { color: var(--dim); font-size: 13px }
+.site-views { display: inline-block; height: 20px; width: auto; margin-inline: 8px; vertical-align: middle }
 .page__footer-copyright a:last-child { float: right }
 body:has(dialog[open]) { overflow: hidden }
 dialog { width: min(92vw, 740px); max-width: none; padding: 28px; border: none; border-radius: 16px; color: var(--ink); box-shadow: 0 20px 90px #091b3450 }
