@@ -25,8 +25,8 @@
       {% endfor %}
     </div>
   </div>
-  {% assign selected = site.data.papers | where_exp: "item", "item.kind != 'preprint'" | group_by: "year" | sort: "name" | reverse %}
-  {% for year in selected %}
+  {% assign years = site.data.papers | group_by: "year" | sort: "name" | reverse %}
+  {% for year in years %}
     <div class="paper-group">
       <h3 class="paper-year">{{ year.name }}</h3>
       {% for p in year.items %}
@@ -34,13 +34,6 @@
       {% endfor %}
     </div>
   {% endfor %}
-  {% assign preprints = site.data.papers | where: "kind", "preprint" %}
-  <section id="preprints" class="paper-group">
-    <h2>{% include heading.html key="preprints" %}</h2>
-    {% for p in preprints %}
-      {% include publication.html %}
-    {% endfor %}
-  </section>
 </section>
 {% capture cv %}{% include cv.md %}{% endcapture %}
 <div class="cv">{{ cv | markdownify }}</div>

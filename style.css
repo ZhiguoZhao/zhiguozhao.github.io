@@ -219,10 +219,6 @@ dialog .copy svg { margin-right: 6px }
 .translation { color: var(--dim); font-size: .78em; font-weight: 500; letter-spacing: 0 }
 .page__content .paper-year { margin: 18px 0 0; font-size: 18px; color: var(--dim); font-weight: 600; letter-spacing: .04em }
 .paper-year + article { padding-top: 12px }
-.page__content #preprints h2 {
-  font-size: 24px; color: var(--ink); line-height: 1.4;
-  margin: 38px 0 0; padding-bottom: 12px; border-bottom: 1px solid var(--line);
-}
 .page__content .cv h1[id] {
   color: var(--ink); margin: 1.45em 0 .5em; scroll-margin-block-start: 0;
 }
@@ -259,7 +255,6 @@ dialog .copy svg { margin-right: 6px }
 @media (max-width: 720px) {
   .sidebar .author__lab { margin: 0 }
   .sidebar .author__lab p { margin-top: 0 }
-  .page__content #preprints h2 { font-size: 21px; margin-top: 28px }
   .page__content .paper-year { font-size: 17px; margin-top: 14px }
   .cv { font-size: 15px }
   .cv ul { padding-left: 1.15em }

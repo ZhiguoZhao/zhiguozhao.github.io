@@ -7,5 +7,5 @@ This site uses [Academic Pages](https://github.com/academicpages/academicpages.g
 ## Updating the site
 
 - Edit `_config.yml` for author links and `_data/labels.yml` for bilingual interface labels. The biographies, education, projects and honors are in `_data/profile.yml`. The homepage renders these CV sections using `_includes/cv.md`, adapted from [Academic Pages CV](https://github.com/academicpages/academicpages.github.io/blob/c433dbd4f9f8295b9c010e33d764699220abf83b/_pages/cv.md).
-- Add papers to `_data/papers.json` in display order. Use `conference`, `journal` or `preprint` for the kind. Add the corresponding figure to `assets/<id>.webp`. The filters and citations update automatically.
+- Add papers to `_data/papers.json` in reverse chronological order within each year, including preprints. The homepage groups all types by year, newest first. Use `conference`, `journal` or `preprint` for the kind. Add the corresponding figure to `assets/<id>.webp`. The filters and citations update automatically.
 - To preview with Jekyll, run `jekyll serve`. GitHub Pages builds the root of the main branch.
