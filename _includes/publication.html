@@ -25,10 +25,14 @@
     {{ icons.zoom }}
   </button>
   <div class="details">
+    {% if p.paper_hidden %}
+    <div class="venue"><b>{{ t.preprint }} {{ p.year }}</b></div>
+    {% else %}
     <div class="venue"><b>{% if p.venue == 'ITSC' %}IEEE {% endif %}{{ p.venue }}{% if p.venue == 'AAAI' or p.arxiv %} {{ p.year }}{% endif %}</b>
       <span>{% if p.arxiv %}arXiv:{{ p.arxiv }}{% elsif p.online_first %}{{ p.source }}, {{ p.year }} · {{ t.online_first }}{% elsif p.kind == 'journal' %}{{ p.source }}, {{ p.volume }}({{ p.number }}), {{ p.pages | replace: '--', '–' }}, {{ p.year }}.{% else %}{{ p.source }} ({{ p.venue }}), {{ p.year }}.{% endif %}{% if p.accepted %} · {{ t.accepted }}{% endif %}</span>
     </div>
-    <h3><a href="{{ url }}" target="_blank" rel="noopener">{{ paper_title | escape }}</a></h3>
+    {% endif %}
+    <h3>{% if p.paper_hidden %}{{ paper_title | escape }}{% else %}<a href="{{ url }}" target="_blank" rel="noopener">{{ paper_title | escape }}</a>{% endif %}</h3>
     {% if subtitle %}<p class="subtitle"><em>{{ subtitle | escape }}</em></p>{% endif %}
     <p class="authors">
       {% assign names = author_list | split: ", " %}
@@ -37,13 +41,18 @@
     </p>
     <p class="summary">{{ p[page.lang] }}</p>
     <div class="actions">
-      {% if p.arxiv %}<a href="https://arxiv.org/pdf/{{ p.arxiv }}" target="_blank" rel="noopener">{{ icons.file }} PDF</a>{% endif %}
-      <a href="{{ p.paper_url | default: url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.pdf %}{{ t.final_pdf }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
+      {% unless p.paper_hidden %}
+        {% if p.arxiv %}<a href="https://arxiv.org/pdf/{{ p.arxiv }}" target="_blank" rel="noopener">{{ icons.file }} PDF</a>{% endif %}
+        <a href="{{ p.paper_url | default: url }}" target="_blank" rel="noopener">{% if p.arxiv %}{{ icons.link }} arXiv{% else %}{{ icons.file }} {% if p.pdf %}{{ t.final_pdf }}{% else %}{{ t.paper }}{% endif %}{% endif %}</a>
+      {% endunless %}
       {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">{{ icons.github }} GitHub</a>{% endif %}
       {% if p.demo %}<a href="{{ p.demo | relative_url }}">{{ icons.link }} {{ t.planning_demo }}</a>{% endif %}
-      <button class="cite" aria-haspopup="dialog">{{ icons.quote }} BibTeX</button>
+      {% if p.project %}<a href="{{ p.project | relative_url }}">{{ icons.link }} {{ t.project_page }}</a>{% endif %}
+      {% unless p.paper_hidden %}<button class="cite" aria-haspopup="dialog">{{ icons.quote }} BibTeX</button>{% endunless %}
     </div>
+    {% unless p.paper_hidden %}
     {% capture bib %}{% include citation.html %}{% endcapture %}
     <template>{{ bib | strip | escape }}</template>
+    {% endunless %}
   </div>
 </article>

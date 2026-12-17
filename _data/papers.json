@@ -6,12 +6,13 @@
     "authors": "Zhiguo Zhao, Kun Chen, Xiaoxi Hu, Cairong Zhao, Cong Zhao, Yuxiong Ji",
     "pdf": "/files/TRACE-VLA.pdf",
     "code": "https://github.com/ZhiguoZhao/TRACE-VLA",
+    "project": "/TRACE-VLA/",
     "zh": "提出面向自动驾驶视觉语言动作模型的可信规划框架，通过轨迹点级场景证据关联、证据风险推理与不确定性引导的轨迹规划，提升复杂交通环境下的决策可靠性。",
     "en": "TRACE-VLA links each waypoint to scene evidence, reasons about risk and uses uncertainty to guide trajectory planning. These steps help vision-language-action models make more reliable driving decisions in complex traffic."
   },
   {
     "id": "aplaw", "kind": "preprint", "venue": "arXiv", "year": 2026,
-    "arxiv": "2611.35487",
+    "paper_hidden": true,
     "demo": "/APLaW-V2X/",
     "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
     "authors": "Zhiguo Zhao, Siyi Yan, Peitong Wu, Xiaoxi Hu, Kun Chen, Cong Zhao, Cairong Zhao, Yuchuan Du, Yuxiong Ji",

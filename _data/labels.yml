@@ -22,6 +22,7 @@ zh:
   final_pdf: 最终版 PDF
   paper: 论文
   planning_demo: 规划演示
+  project_page: 项目主页
   zoom: 放大查看
   close: 关闭
   copy: 复制引用
@@ -52,6 +53,7 @@ en:
   final_pdf: Final PDF
   paper: Paper
   planning_demo: Planning Demo
+  project_page: Project Page
   zoom: Enlarge
   close: Close
   copy: Copy BibTeX
