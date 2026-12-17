@@ -45,7 +45,7 @@ svg { width: 1.14em; height: 1.14em; vertical-align: -.21em; fill: none; stroke:
 #main { margin-top: 42px }
 #main .page { padding: 0; width: calc(100% - 262px); float: right; margin: 0 }
 #main .sidebar { top: calc(var(--bar) + 32px); position: sticky; float: left; width: 220px; max-height: calc(100vh - var(--bar) - 55px); padding: 0; margin: 0; bottom: auto; overflow: auto; opacity: 1 }
-.author__avatar img { aspect-ratio: 1; object-fit: cover; background: white }
+.author__avatar img { aspect-ratio: 1; object-fit: cover; object-position: 50% 2%; background: white }
 .sidebar .author__name { color: var(--ink); margin: 17px 0 4px; font-size: 23px; line-height: 1.4 }
 .author__name span { font-weight: 500; font-size: 17px; margin-left: 3px; letter-spacing: -.3px }
 .sidebar .author__bio { font-weight: 600; font-size: 14px; margin: 4px 0 10px; color: var(--text) }
@@ -54,7 +54,7 @@ svg { width: 1.14em; height: 1.14em; vertical-align: -.21em; fill: none; stroke:
 .sidebar .author__urls li { margin: 0 0 9px; padding: 0; font-size: 14px; line-height: 1.55; color: var(--text) }
 .sidebar .author__urls a { margin: 0; padding: 0; font-size: inherit }
 .sidebar .author__urls svg { margin-right: 5px; width: 17px; height: 17px }
-.sidebar .author__urls li:last-child svg { color: #79ac2c }
+.sidebar .author__urls a[href^="https://orcid.org/"] svg { color: #79ac2c }
 .page__content .page__title, .page__content .toolbar h2 { color: var(--ink); font-size: 25px; line-height: 1.3; font-weight: 700; padding: 0; margin: 0; border: none }
 .page__content .intro { font-size: 16px; line-height: 1.85; margin: 14px 0 0; text-wrap: pretty }
 .toolbar { display: flex; justify-content: space-between; align-items: center; padding: 0 0 14px; margin-top: 34px; border-bottom: 1px solid var(--line) }

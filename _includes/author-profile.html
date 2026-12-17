@@ -19,6 +19,9 @@
       <li><a href="mailto:{{ author.email }}">{{ icons.mail }} {{ author.email }}</a></li>
       <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener">{{ icons.github }} GitHub</a></li>
       <li><a href="https://orcid.org/{{ author.orcid }}" target="_blank" rel="noopener">{{ icons.orcid }} ORCID</a></li>
+      {% if author.googlescholar %}
+        <li><a href="{{ author.googlescholar | escape }}" target="_blank" rel="noopener">{{ icons.globe }} Google Scholar</a></li>
+      {% endif %}
     </ul>
   </div>
 </div>
