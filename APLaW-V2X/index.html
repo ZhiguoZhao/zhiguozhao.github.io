@@ -16,6 +16,8 @@
   <link rel="canonical" href="https://zhiguozhao.github.io/APLaW-V2X/">
   <link rel="icon" href="assets/mark.svg?v=2" type="image/svg+xml">
   <link rel="stylesheet" href="assets/demo.css?v=4">
+  <link rel="stylesheet" href="https://zhiguozhao.github.io/assets/daily-visitors.css">
+  <script type="module" src="https://zhiguozhao.github.io/assets/daily-visitors.js"></script>
   <script src="assets/demo.js" type="module"></script>
   <title>APLaW-V2X · Cooperative Planning Demo</title>
 </head>
@@ -120,9 +122,14 @@
     <section class="visitor-stats" aria-labelledby="visitor-stats-title">
       <iframe src="assets/visitor-globe.html" title="APLaW-V2X visitor globe" width="216" height="228"
         sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="strict-origin"></iframe>
-      <div>
-        <h2 id="visitor-stats-title">Visitor globe</h2>
-        <a href="https://mapmyvisitors.com/web/1ca3y#morris-change" referrerpolicy="no-referrer">Traffic history</a>
+      <div class="visitor-data" data-daily-visitors="aplaw-v2x">
+        <div class="visitor-header">
+          <h2 id="visitor-stats-title">Visitors today</h2>
+          <strong class="visitor-total" aria-live="polite">…</strong>
+          <a href="https://mapmyvisitors.com/web/1ca3y#morris-change" referrerpolicy="no-referrer">Traffic history</a>
+        </div>
+        <div class="visitor-week"></div>
+        <p>Last 7 days · One visit per browser per day (UTC+8) · <a href="https://v2.jasoncameron.dev/abacus/" referrerpolicy="no-referrer">Abacus</a></p>
         <p>MapMyVisitors uses IP addresses to estimate visitor locations. <a href="https://mapmyvisitors.com/b/policy" referrerpolicy="no-referrer">Privacy details</a></p>
       </div>
     </section>

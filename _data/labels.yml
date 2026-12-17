@@ -31,6 +31,8 @@ zh:
   top: 回到顶部
   site_views: 首页访问量
   site_traffic_history: 访问趋势
+  daily_visitors: 今日访客
+  visitor_method: 近 7 天 · 按北京时间，每个浏览器每天计一次
   visitor_globe: 访客地球
   visitor_globe_privacy: MapMyVisitors 根据访客 IP 推算大致位置。
   visitor_globe_policy: 隐私说明
@@ -67,6 +69,8 @@ en:
   top: Back to top
   site_views: Homepage views
   site_traffic_history: Traffic history
+  daily_visitors: Visitors today
+  visitor_method: Last 7 days · One visit per browser per day (UTC+8)
   visitor_globe: Visitor globe
   visitor_globe_privacy: MapMyVisitors uses visitor IP addresses to estimate location.
   visitor_globe_policy: Privacy details
