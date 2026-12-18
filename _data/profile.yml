@@ -32,7 +32,6 @@ zh:
       description: 开展路侧相机自动标定、单目高精度定位以及相机与激光雷达的多传感器空间同步研究。
   honors:
     - 北京工业大学研究生科技创新奖
-    - 太原理工大学软件学院优秀毕业生
 en:
   lab: Key Laboratory of Road and Traffic Engineering, Ministry of Education, Tongji University
   bio:
@@ -58,4 +57,3 @@ en:
       description: I worked on automatic roadside camera calibration, high-precision monocular localization and spatial alignment of cameras and LiDAR sensors.
   honors:
     - Graduate Science and Technology Innovation Award, Beijing University of Technology
-    - Outstanding Graduate, College of Software, Taiyuan University of Technology
