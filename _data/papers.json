@@ -28,17 +28,6 @@
     "en": "Gap2Co uses past observations to complete the 3D scene, then requests evidence from nearby vehicles where it can most improve occupancy prediction."
   },
   {
-    "id": "fact", "kind": "journal", "venue": "中国公路学报", "year": 2026,
-    "source": "China Journal of Highway and Transport", "online_first": "2026-11-04",
-    "title": "A Health Monitoring and Deviation Diagnosis Method for Roadside Perception Units",
-    "title_zh": "路侧感知单元健康监测与偏差诊断方法",
-    "authors": "Zhiguo Zhao, Yonglin Zhan, Cong Zhao, Chenglong Liu, Yuchuan Du, Yuxiong Ji",
-    "authors_zh": "赵治国, 战永林, 赵聪, 刘成龙, 杜豫川, 暨育雄", "corresponding": 6,
-    "url": "https://link.cnki.net/urlid/61.1313.u.20261103.1612.006",
-    "zh": "提出基于车辆众包探针的路侧感知单元健康监测与偏差诊断方法（FACT-Trigger），利用自然过车车辆提供外部参照，在无需真实故障类型标签训练的条件下，实现时间同步偏差、空间同步偏差及复合偏差的检测与诊断。",
-    "en": "FACT-Trigger uses observations from passing vehicles as an external reference to monitor roadside perception units. It detects and diagnoses temporal, spatial and combined synchronization errors without training on labeled real-world fault types."
-  },
-  {
     "id": "belt", "kind": "journal", "venue": "IEEE T-ITS", "year": 2026,
     "source": "IEEE Transactions on Intelligent Transportation Systems", "volume": "27", "number": "1", "pages": "725--741",
     "title": "BELT-Fusion: Bayesian Evidential Late Fusion for Trustworthy V2X Perception",
@@ -55,15 +44,6 @@
     "doi": "10.1109/ITSC60802.2025.11423007",
     "zh": "提出基于证据回归与混合分布的多模态三维目标检测方法，实现对检测结果不确定性的显式建模，提升传感器噪声干扰下目标检测的可靠性。",
     "en": "EvMVX-Net uses evidential regression and mixture distributions to model uncertainty in multimodal 3D detections, improving reliability under sensor noise."
-  },
-  {
-    "id": "sensors", "kind": "journal", "venue": "Sensors", "year": 2023,
-    "source": "Sensors", "volume": "23", "number": "23", "pages": "9527",
-    "title": "Automatic Roadside Camera Calibration with Transformers",
-    "authors": "Yong Li, Zhiguo Zhao, Yunli Chen, Xiaoting Zhang, Rui Tian", "equal": 2,
-    "doi": "10.3390/s23239527", "paper_url": "https://www.mdpi.com/1424-8220/23/23/9527",
-    "zh": "提出基于 Transformer 的路侧相机自动标定方法，利用道路场景中的几何结构与语义信息实现消失点检测和相机参数估计。",
-    "en": "A Transformer uses geometric structure and semantic cues in road scenes to detect vanishing points and estimate roadside camera parameters automatically."
   },
   {
     "id": "geofig", "kind": "conference", "venue": "ITSC", "year": 2023,
